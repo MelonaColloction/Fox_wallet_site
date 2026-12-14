@@ -901,37 +901,6 @@ body {
     transition: 0.2s; display: flex; align-items: center; justify-content: center;
 }
 .wallet-item-row .wallet-menu-btn:hover { background: var(--bg-item-hover); color: var(--text-primary); }
-/* Foxchain wallet menu and recovery view */
-.foxchain-wallet-row .wallet-menu-btn{font-size:1.55rem;min-width:34px}
-.fox-menu-heading{font-size:.9rem;font-weight:800;color:var(--accent-success);padding:8px 12px 12px;border-bottom:1px solid var(--border-light);margin-bottom:4px}
-.fox-recovery-dialog{width:min(430px,calc(100vw - 28px));max-height:88dvh;overflow:auto;margin:auto;padding:20px;border-radius:24px;background:var(--bg-secondary);color:var(--text-primary);border:1px solid rgba(76,211,139,.45);box-shadow:0 24px 80px rgba(0,0,0,.65)}
-.fox-recovery-dialog::backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(7px)}
-.fox-recovery-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.fox-recovery-mark{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:rgba(76,211,139,.13);font-size:1.4rem}
-.fox-recovery-head h2{font-size:1rem;color:var(--accent-success);margin:0 0 4px}
-.fox-recovery-head p{font-size:.7rem;color:var(--text-secondary)}
-.fox-recovery-close{margin-right:auto;border:0;background:var(--bg-input);color:var(--text-primary);width:34px;height:34px;border-radius:50%;font-size:1.3rem}
-.fox-recovery-warning{padding:12px;border-radius:14px;background:rgba(233,69,96,.1);border:1px solid rgba(233,69,96,.35);font-size:.72rem;line-height:1.8;color:var(--text-secondary);margin-bottom:14px}
-.fox-recovery-words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:16px}
-.fox-recovery-word{display:flex;align-items:center;gap:9px;padding:10px 12px;border:1px solid var(--border-light);background:var(--bg-input);border-radius:12px;min-width:0}
-.fox-recovery-word small{color:var(--accent-success);font-size:.62rem;min-width:16px}
-.fox-recovery-word b{font-family:monospace;font-size:.78rem;direction:ltr;overflow-wrap:anywhere}
-.foxchain-history-list .foxchain-history-item{align-items:flex-start;cursor:default}
-.foxchain-history-logo{border-radius:50%;object-fit:cover;border:1px solid var(--border-light)}
-.fox-history-meta{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;font-size:.66rem;line-height:1.6;margin-top:4px}
-.fox-history-meta span{color:var(--text-muted);flex-shrink:0}
-.fox-history-meta b{color:var(--text-secondary);font-weight:600;text-align:left;min-width:0;overflow-wrap:anywhere}
-.fox-history-meta .fox-history-hash{font-family:monospace;font-size:.62rem}
-.fox-history-meta .fox-in{color:var(--accent-success)}
-.fox-history-meta .fox-out{color:var(--accent-primary)}
-/* Foxchain wallet card: same visual language as Avalanche wallets */
-.wallet-item-row.foxchain-wallet-row{min-height:82px;padding:12px 14px;border-radius:20px;background:linear-gradient(145deg,var(--bg-item),rgba(12,20,18,.92));border:1px solid rgba(76,211,139,.32);gap:12px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
-.foxchain-wallet-avatar{background:linear-gradient(135deg,#152b25,#07130f)!important;border:1px solid rgba(76,211,139,.38);overflow:hidden}
-.foxchain-wallet-avatar img{width:100%;height:100%;object-fit:cover}
-.wallet-network-tag{font-size:.58rem;letter-spacing:.08em;color:#62d99a;background:rgba(76,211,139,.12);padding:3px 7px;border-radius:8px;vertical-align:middle}
-.fox-wallet-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
-.fox-wallet-actions .wallet-menu-btn{width:36px;height:36px;border-radius:11px;border:1px solid var(--border-light);background:var(--bg-status)}
-
 
 /* FIXED CENTERED WALLET MENU (Trust Style) */
 .wallet-menu-dropdown {
@@ -1354,7 +1323,6 @@ body {
 }
 
 body.fox-page-open{overflow:hidden!important;overscroll-behavior:none!important}
-@keyframes foxTxSpin{to{transform:rotate(360deg)}}
 </style>
 
 <style id="fox-mobile-premium-redesign">
@@ -1641,45 +1609,6 @@ body.fox-page-open { overflow: hidden !important; }
  .modal-overlay.page-screen>.modal,.modal-overlay.page-screen>.modal-fullscreen{min-height:min(780px,calc(100dvh - 40px))!important;max-height:calc(100dvh - 40px)!important;border:1px solid var(--border-color)!important;border-radius:26px!important;overflow-y:auto!important;box-shadow:0 24px 80px rgba(0,0,0,.38)!important}
 }
 @media(prefers-reduced-motion:reduce){.modal-overlay.page-screen:not(.closed){animation:none!important}}
-
-/* Professional bilingual saved-address book */
-#favoritesModal .favorite-item{display:flex;align-items:center;gap:12px;padding:14px;margin:10px 0;border:1px solid var(--border-light);border-radius:18px;background:linear-gradient(145deg,var(--bg-item),rgba(15,23,32,.42));box-shadow:0 7px 20px rgba(0,0,0,.12)}
-#favoritesModal .fav-info{min-width:0;flex:1}
-#favoritesModal .fav-name{display:flex;align-items:center;gap:8px;font-weight:800;font-size:.94rem;margin-bottom:7px}
-#favoritesModal .fav-network{font-size:.64rem;letter-spacing:.04em;padding:3px 8px;border-radius:999px;background:rgba(76,211,139,.12);color:var(--accent-success);border:1px solid rgba(76,211,139,.24)}
-#favoritesModal .fav-address{font: .72rem/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--text-muted);overflow-wrap:anywhere;direction:ltr;text-align:left}
-#favoritesModal .fav-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-#favoritesModal .fav-actions button{min-width:36px;height:36px;border:1px solid var(--border-light);border-radius:11px;background:var(--bg-card);color:var(--text-primary)}
-#favoritesModal .fav-actions button:hover{border-color:var(--accent-primary)}
-#addFavoriteModal .input-group input{border-radius:13px}
-#addFavoriteModal .fav-field-label{display:block;margin:10px 2px 6px;color:var(--text-muted);font-size:.76rem;font-weight:700}
-
-/* Foxchain UX refinements */
-.foxchain-history-list{display:flex;flex-direction:column;gap:9px;padding-bottom:88px}
-.foxchain-history-item{display:flex;align-items:center;gap:11px;padding:11px 12px!important;border:1px solid var(--border-light);border-right:3px solid var(--accent-primary);border-radius:16px;background:var(--bg-card);cursor:pointer;min-height:66px}
-.foxchain-history-item .tx-image{width:42px;height:42px;flex:0 0 42px;border-radius:12px;object-fit:cover}
-.foxchain-history-item .tx-info{min-width:0;flex:1}
-.foxchain-history-item .tx-title{font-size:.88rem;font-weight:800;margin-bottom:3px}
-.foxchain-history-item .fox-history-summary{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.72rem;color:var(--text-muted)}
-.foxchain-history-item .fox-history-summary b{font-size:.76rem;color:var(--text-primary);direction:ltr;white-space:nowrap}
-.foxchain-history-item .fox-history-meta{display:none}
-.favorites-list .favorite-item,.favorites-list .favorite-card{border:1px solid var(--border-light)!important;border-radius:16px!important;background:linear-gradient(135deg,var(--bg-card),var(--bg-item))!important;padding:14px!important;margin:9px 0!important}
-#favoritesModal .modal{border:1px solid var(--border-light);border-radius:24px;background:var(--bg-card);box-shadow:0 20px 60px #0008}
-
-/* Foxchain mint experience — branded, responsive, no browser-native prompts */
-.fox-action-overlay{position:fixed;inset:0;z-index:10080;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(0,0,0,.78);backdrop-filter:blur(12px)}
-.fox-action-overlay.show{display:flex}
-.fox-action-dialog{width:min(94vw,520px);max-height:88vh;overflow:auto;padding:22px;border:1px solid rgba(91,220,151,.35);border-radius:28px;background:radial-gradient(ellipse at 50% -10%,rgba(69,220,145,.2),transparent 48%),linear-gradient(155deg,#151b24,#090d12 72%);box-shadow:0 28px 90px #000b;color:#fff}
-.fox-action-head{text-align:center;margin-bottom:20px}.fox-action-emblem{width:66px;height:66px;margin:0 auto 12px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(145deg,#163d2b,#101c18);border:1px solid #53d99366;box-shadow:0 8px 30px #43d78b22;font-size:2rem}.fox-action-head h2{margin:0 0 6px;font-size:1.25rem}.fox-action-head p{margin:0;color:#9ba6b3;font-size:.82rem;line-height:1.8}
-.fox-action-grid{display:grid;grid-template-columns:1fr;gap:11px}.fox-action-choice{width:100%;display:flex;align-items:center;gap:14px;text-align:right;padding:16px;border-radius:18px;border:1px solid #ffffff18;background:linear-gradient(110deg,#151e20,#10131a);color:#fff;font:inherit;cursor:pointer}.fox-action-choice:active{transform:scale(.99)}.fox-action-choice .choice-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:#42d78b18;font-size:1.55rem}.fox-action-choice b{display:block;font-size:.96rem}.fox-action-choice small{display:block;color:#9ba6b3;margin-top:4px;font-size:.72rem}
-.fox-action-dialog .mint-field{display:block;margin:13px 0;text-align:right}.fox-action-dialog .mint-field span{display:block;color:#b8c3ce;font-size:.78rem;margin:0 4px 7px}.fox-action-dialog .mint-field input,.fox-action-dialog .mint-field textarea,.fox-action-dialog .mint-field select{width:100%;box-sizing:border-box;border:1px solid #ffffff20;border-radius:14px;padding:14px;background:#080e16;color:#fff;font:inherit;outline:none}.fox-action-dialog .mint-field input:focus,.fox-action-dialog .mint-field textarea:focus,.fox-action-dialog .mint-field select:focus{border-color:#55d993;box-shadow:0 0 0 3px #55d99320}.fox-action-actions{display:flex;gap:10px;margin-top:20px}.fox-action-actions>*{flex:1}.fox-action-note{padding:12px 14px;border-radius:14px;background:#55d99312;border:1px solid #55d99324;color:#b9d8c8;font-size:.73rem;line-height:1.8;margin-top:14px}
-
-.fox-mint-dialog{width:min(94vw,480px);padding:22px;border:1px solid rgba(83,220,145,.35);border-radius:26px;background:radial-gradient(circle at 50% 0,rgba(66,210,139,.16),transparent 42%),var(--bg-card);box-shadow:0 24px 80px #0009}
-.fox-mint-dialog .mint-field{display:block;margin:12px 0;text-align:right}
-.fox-mint-dialog .mint-field span{display:block;color:var(--text-secondary);font-size:.78rem;margin:0 4px 6px}
-.fox-mint-dialog .mint-field input,.fox-mint-dialog .mint-field textarea{width:100%;box-sizing:border-box;border:1px solid var(--border-light);border-radius:13px;padding:13px;background:var(--bg-input);color:var(--text-primary);font:inherit;outline:none}
-.fox-mint-dialog .mint-field input:focus,.fox-mint-dialog .mint-field textarea:focus{border-color:#55d993;box-shadow:0 0 0 3px #55d99320}
-
 </style>
 
 </head>
@@ -1737,10 +1666,6 @@ body.fox-page-open { overflow: hidden !important; }
             <div class="header-controls mobile-header-controls">
                 <button class="wallet-selector-btn" onclick="openWalletListModal()" id="walletSelectorBtn" aria-label="Wallets" title="Wallets">👛</button>
                 <button class="lang-btn" onclick="toggleLanguage()" id="langBtn" aria-label="Change language" title="Change language">🇺🇸</button>
-                <button type="button" class="lang-btn" id="foxMintLogoBtn" onclick="onFoxMintLogoClick()" aria-label="Foxchain Mint" title="مینت Foxchain"
-                    style="padding:0!important;overflow:hidden;border-radius:50%;width:42px;height:42px;min-width:42px;display:none;align-items:center;justify-content:center;">
-                    <img src="https://raw.githubusercontent.com/Manirahbari/image/refs/heads/main/file_000000002f94824689c8ee58d4425073.png" alt="" style="width:100%;height:100%;object-fit:cover;" />
-                </button>
                 <button class="top-settings-btn" onclick="showSettings()" aria-label="Settings" title="Settings">⚙</button>
             </div>
         </div>
@@ -1773,23 +1698,7 @@ body.fox-page-open { overflow: hidden !important; }
         </div>
 
         <!-- TABS -->
-        
-            <!-- Foxchain mint panel (only when authorized) -->
-            <div id="foxMintPanel" class="hidden" style="margin-bottom:14px;background:var(--bg-item);border:1px solid var(--border-light);border-radius:18px;padding:14px;">
-                <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
-                    <img id="foxChainLogo" src="https://raw.githubusercontent.com/Manirahbari/image/refs/heads/main/file_000000002f94824689c8ee58d4425073.png" alt="Foxchain" style="width:36px;height:36px;border-radius:50%;object-fit:cover;" />
-                    <div>
-                        <div style="font-weight:700;font-size:0.9rem;">ساخت توکن / مینت NFT</div>
-                        <div class="desc" style="font-size:0.7rem;margin:0;" id="foxMintAuthLabel">فقط والت‌های تأییدشده</div>
-                    </div>
-                </div>
-                <div class="btn-group">
-                    <button class="btn btn-primary" type="button" onclick="openFoxMintMemeModal()">🪙 ساخت میم‌کوین</button>
-                    <button class="btn btn-secondary" type="button" onclick="openFoxMintNftModal()">🖼️ مینت NFT</button>
-                </div>
-            </div>
-
-            <div class="tabs-container">
+        <div class="tabs-container">
             <button class="tab-btn active" id="tabTokensBtn" onclick="switchMainTab('tokens')">
                 🪙 <span id="tabTokensLabel">توکن‌ها</span>
             </button>
@@ -1955,33 +1864,9 @@ body.fox-page-open { overflow: hidden !important; }
             </div>
             
             <div id="loginOptions">
-                <button class="btn btn-primary btn-full" onclick="showCreateWallet()" id="loginCreateBtn">🆕 ساخت کیف پول جدید (Avalanche)</button>
+                <button class="btn btn-primary btn-full" onclick="showCreateWallet()" id="loginCreateBtn">🆕 ساخت کیف پول جدید</button>
                 <br><br>
-                <button class="btn btn-success btn-full" onclick="showCreateFoxWallet()" id="loginCreateFoxBtn">🦊 ساخت والت Foxchain (فقط ۱ عدد)</button>
-                <br><br>
-                <button class="btn btn-outline btn-full" onclick="showImportWallet()" id="loginImportBtn">📥 وارد کردن کیف پول Avalanche</button>
-                <br><br>
-                <button class="btn btn-outline btn-full" onclick="showImportFoxWallet()" id="loginImportFoxBtn">📥 وارد کردن والت Foxchain</button>
-            </div>
-
-            <div id="createFoxSection" class="hidden">
-                <div class="warning-box">⚠️ این عبارت ۸۰ کاراکتری تنها راه بازیابی والت Foxchain است. فقط یک‌بار ساخته می‌شود.</div>
-                <div class="desc" style="margin:10px 0;word-break:break-all;font-family:monospace;font-size:0.75rem;background:var(--bg-input);padding:12px;border-radius:12px;" id="foxRecoveryDisplay">—</div>
-                <div class="input-group"><input type="text" id="createFoxWalletName" placeholder="نام والت Fox (مثلاً: Fox اصلی)" maxlength="30" /></div>
-                <div class="input-group"><input type="password" id="createFoxPass" placeholder="رمز عبور (حداقل ۶ کاراکتر)" /></div>
-                <div class="input-group"><input type="password" id="createFoxPass2" placeholder="تکرار رمز عبور" /></div>
-                <button class="btn btn-success btn-full" onclick="finishCreateFoxWallet()" id="createFoxSaveBtn" style="margin-top:10px;">✅ ذخیره والت Foxchain</button>
-                <button class="btn btn-outline btn-full" onclick="backToLogin()" style="margin-top:6px;">🔙 بازگشت</button>
-            </div>
-
-            <div id="importFoxSection" class="hidden">
-                <div class="desc">عبارت بازیابی ۸۰ کاراکتری Foxchain را وارد کنید</div>
-                <div class="input-group"><textarea id="importFoxRecovery" rows="3" placeholder="عبارت ۸۰ کاراکتری" style="border-radius:16px;width:100%;padding:12px;"></textarea></div>
-                <div class="input-group"><input type="text" id="importFoxWalletName" placeholder="نام والت" maxlength="30" /></div>
-                <div class="input-group"><input type="password" id="importFoxPass" placeholder="رمز عبور جدید" /></div>
-                <div class="input-group"><input type="password" id="importFoxPass2" placeholder="تکرار رمز" /></div>
-                <button class="btn btn-success btn-full" onclick="finishImportFoxWallet()">✅ وارد کردن</button>
-                <button class="btn btn-outline btn-full" onclick="backToLogin()" style="margin-top:6px;">🔙 بازگشت</button>
+                <button class="btn btn-outline btn-full" onclick="showImportWallet()" id="loginImportBtn">📥 وارد کردن کیف پول</button>
             </div>
 
             <div id="createSection" class="hidden">
@@ -2032,41 +1917,11 @@ body.fox-page-open { overflow: hidden !important; }
             <div class="desc" id="addWalletDesc">یک کیف پول بسازید یا وارد کنید</div>
             
             <div id="addWalletOptions">
-                <button class="btn btn-primary btn-full" onclick="showAddCreateWallet()" id="addCreateBtn">🆕 ساخت کیف پول Avalanche</button>
+                <button class="btn btn-primary btn-full" onclick="showAddCreateWallet()" id="addCreateBtn">🆕 ساخت کیف پول جدید</button>
                 <br><br>
-                <button class="btn btn-success btn-full" onclick="showAddCreateFoxWallet()" id="addCreateFoxBtn">🦊 ساخت والت Foxchain (فقط ۱ عدد)</button>
-                <br><br>
-                <button class="btn btn-outline btn-full" onclick="showAddImportWallet()" id="addImportBtn">📥 وارد کردن کیف پول Avalanche</button>
-                <br><br>
-                <button class="btn btn-outline btn-full" onclick="showAddImportFoxWallet()" id="addImportFoxBtn">📥 وارد کردن والت Foxchain</button>
-                <br><br>
-                <button class="btn btn-outline btn-full" onclick="showAddImportFoxOwner()" id="addImportFoxOwnerBtn">👑 بازیابی والت مالک (مُهر Genesis)</button>
+                <button class="btn btn-outline btn-full" onclick="showAddImportWallet()" id="addImportBtn">📥 وارد کردن کیف پول</button>
                 <br><br>
                 <button class="btn btn-secondary btn-full" onclick="closeAddWalletModal()" id="addCancelBtn">❌ لغو</button>
-
-            <div id="addFoxOwnerSection" class="hidden">
-                <div class="warning-box">مُهر Genesis مالک را وارد کنید. این همان عبارت بازیابی مالک است.</div>
-                <div class="input-group"><input type="password" id="addFoxOwnerSeal" placeholder="مُهر مالک" /></div>
-                <div class="input-group"><input type="text" id="addFoxOwnerName" placeholder="نام (مثلاً: مالک Fox)" maxlength="30" /></div>
-                <button class="btn btn-success btn-full" onclick="finishAddImportFoxOwner()">✅ بازیابی مالک</button>
-                <button class="btn btn-outline btn-full" onclick="backToAddWalletOptions()" style="margin-top:6px;">🔙 بازگشت</button>
-            </div>
-            </div>
-
-            <div id="addFoxCreateSection" class="hidden">
-                <div class="warning-box">⚠️ این عبارت ۸۰ کاراکتری تنها راه بازیابی والت Foxchain است. فقط یک والت Fox مجاز است.</div>
-                <div class="desc" style="margin:10px 0;word-break:break-all;font-family:monospace;font-size:0.72rem;background:var(--bg-input);padding:12px;border-radius:12px;direction:ltr;text-align:left;" id="addFoxRecoveryDisplay">—</div>
-                <div class="input-group"><input type="text" id="addFoxWalletName" placeholder="نام والت Fox (مثلاً: Fox اصلی)" maxlength="30" /></div>
-                <button class="btn btn-success btn-full" onclick="finishAddCreateFoxWallet()" style="margin-top:10px;">✅ ساخت و ذخیره والت Foxchain</button>
-                <button class="btn btn-outline btn-full" onclick="backToAddWalletOptions()" style="margin-top:6px;">🔙 بازگشت</button>
-            </div>
-
-            <div id="addFoxImportSection" class="hidden">
-                <div class="desc">عبارت بازیابی ۸۰ کاراکتری Foxchain</div>
-                <div class="input-group"><textarea id="addImportFoxRecovery" rows="3" placeholder="عبارت ۸۰ کاراکتری" style="border-radius:16px;width:100%;padding:12px;direction:ltr;"></textarea></div>
-                <div class="input-group"><input type="text" id="addImportFoxName" placeholder="نام والت" maxlength="30" /></div>
-                <button class="btn btn-success btn-full" onclick="finishAddImportFoxWallet()">✅ وارد کردن Foxchain</button>
-                <button class="btn btn-outline btn-full" onclick="backToAddWalletOptions()" style="margin-top:6px;">🔙 بازگشت</button>
             </div>
 
             <div id="addCreateSection" class="hidden">
@@ -2164,10 +2019,10 @@ body.fox-page-open { overflow: hidden !important; }
         <div class="modal">
             <h2 style="color:var(--accent-warning);" id="addFavTitle">➕ افزودن آدرس</h2>
             <div class="desc" id="addFavDesc">نام و آدرس را ذخیره کنید</div>
-            <div class="input-group"><input type="text" id="favNameInput" placeholder="نام مخاطب / Contact name" maxlength="50" autocomplete="off" /></div>
+            <div class="input-group"><input type="text" id="favNameInput" placeholder="نام" maxlength="30" /></div>
             <div class="input-group">
-                <input type="text" id="favAddressInput" placeholder="آدرس کیف پول / Wallet address" autocomplete="off" spellcheck="false" dir="ltr" />
-                <button class="btn btn-secondary" onclick="scanQRForFavorite()" style="padding: 10px 12px; flex-shrink:0;" id="favScanBtn" title="Scan QR / اسکن QR" aria-label="Scan QR / اسکن QR">📷</button>
+                <input type="text" id="favAddressInput" placeholder="آدرس کیف پول (0x...)" />
+                <button class="btn btn-secondary" onclick="scanQRForFavorite()" style="padding: 10px 12px; flex-shrink:0;">📷</button>
             </div>
             <button class="btn btn-success btn-full" onclick="saveFavorite()" style="margin-top:12px;" id="addFavSaveBtn">✅ ذخیره</button>
             <button class="btn btn-outline btn-full" onclick="closeAddFavorite()" style="margin-top:6px;" id="addFavCancelBtn">❌ لغو</button>
@@ -3067,8 +2922,7 @@ viewAllNftTx: 'View All NFT Transactions',
 };
 
 function t(key, vars) {
-    // Render exactly one locale: the currently selected language.
-    let str = (translations[currentLang] && translations[currentLang][key]) || key;
+    let str = (translations[currentLang] && translations[currentLang][key]) || (translations.fa[key]) || key;
     if (vars) { for (const k in vars) str = str.replace(new RegExp('\\{' + k + '\\}', 'g'), vars[k]); }
     return str;
 }
@@ -3095,7 +2949,6 @@ let state = {
 function clearSensitiveState() {
     state.currentPassword = null;
     passwordPromptResolve = null;
-    if (typeof lockFoxchainSession === 'function') lockFoxchainSession();
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -3176,7 +3029,7 @@ async function encryptSecure(text, pass) {
     const iv = crypto.getRandomValues(new Uint8Array(12));
     const keyMaterial = await crypto.subtle.importKey('raw', encoder.encode(pass), { name: 'PBKDF2' }, false, ['deriveKey']);
     const key = await crypto.subtle.deriveKey(
-        { name: 'PBKDF2', salt, iterations: 1000000, hash: 'SHA-256' },
+        { name: 'PBKDF2', salt, iterations: 100000, hash: 'SHA-256' },
         keyMaterial, { name: 'AES-GCM', length: 256 }, false, ['encrypt']
     );
     const encrypted = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, encoder.encode(text));
@@ -3186,13 +3039,12 @@ async function encryptSecure(text, pass) {
     combined.set(new Uint8Array(encrypted), salt.length + iv.length);
     let binary = '';
     for (let i = 0; i < combined.length; i++) binary += String.fromCharCode(combined[i]);
-    return 'v3:' + btoa(binary);
+    return 'v2:' + btoa(binary);
 }
 
 async function decryptSecure(encryptedData, pass) {
-    if (encryptedData.startsWith('v3:') || encryptedData.startsWith('v2:')) {
-        const version = encryptedData.startsWith('v3:') ? 'v3:' : 'v2:';
-        const base64Data = encryptedData.substring(version.length);
+    if (encryptedData.startsWith('v2:')) {
+        const base64Data = encryptedData.substring(3);
         const decoder = new TextDecoder();
         const binary = atob(base64Data);
         const combined = new Uint8Array(binary.length);
@@ -3202,7 +3054,7 @@ async function decryptSecure(encryptedData, pass) {
         const ciphertext = combined.slice(28);
         const keyMaterial = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), { name: 'PBKDF2' }, false, ['deriveKey']);
         const key = await crypto.subtle.deriveKey(
-            { name: 'PBKDF2', salt, iterations: version === 'v3:' ? 1000000 : 100000, hash: 'SHA-256' },
+            { name: 'PBKDF2', salt, iterations: 100000, hash: 'SHA-256' },
             keyMaterial, { name: 'AES-GCM', length: 256 }, false, ['decrypt']
         );
         try {
@@ -3536,7 +3388,6 @@ function applyLanguage(lang) {
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'en' ? 'ltr' : 'rtl';
     updateUI();
-    if (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain' && Foxchain.wallet) { try { refreshFoxchainUI(); } catch (_) {} }
 }
 
 function toggleLanguage() {
@@ -3737,8 +3588,6 @@ function startPriceUpdater() {
 // TOKEN SYSTEM — با موازی‌سازی (اصلاح #9)
 // ═══════════════════════════════════════════════════════════════
 async function loadAllTokenBalances(forceFetch = false) {
-    if (typeof Foxchain !== "undefined" && Foxchain.mode === "foxchain") { if (typeof refreshFoxchainUI === "function") await refreshFoxchainUI(); return; }
-
     if (!state.address) return;
     const cacheKey = 'foxCachedTokens_' + state.address.toLowerCase();
     const now = Date.now();
@@ -3831,8 +3680,6 @@ async function loadAllTokenBalances(forceFetch = false) {
 }
 
 function renderTokenList() {
-    if (typeof Foxchain !== "undefined" && Foxchain.mode === "foxchain") { return; }
-
     const container = document.getElementById('tokenList');
     if (!container) return;
     const tokens = Object.values(tokenBalances);
@@ -3857,8 +3704,13 @@ function renderTokenList() {
             ? `<div class="token-logo"><img src="${localLogo}" alt="${symbolKey}" onerror="this.style.opacity='0'" /></div>`
             : (token.image ? `<div class="token-logo"><img src="${token.image}" onerror="this.style.opacity='0'" /></div>` : `<div class="token-logo"></div>`);
 
-        // نمایش موجودی فقط؛ قیمت و درصد تغییر برای هیچ دارایی نمایش داده نمی‌شود.
-        const rightHtml = `<div class="token-balance">${formatTokenBalance(token.balance)}</div>`;
+        // فقط AVAX قیمت و درصد دارد (مثل قبل)
+        const showPrice = !!token.isNative && (token.priceUSD > 0);
+        const rightHtml = showPrice
+            ? `<div class="token-balance">${formatTokenBalance(token.balance)}</div>
+               <div class="token-value">$${formatUSD(token.valueUSD || 0)}</div>
+               <span class="token-change ${changeClass}">${changeSign}${(token.change24h || 0).toFixed(2)}%</span>`
+            : `<div class="token-balance">${formatTokenBalance(token.balance)}</div>`;
 
         html += `
             <div class="token-card" onclick="openTokenDetail('${safeSymbol}')">
@@ -3990,7 +3842,7 @@ function openTokenDetail(symbol) {
         : '';
 
     // AVAX: قیمت + نمودار مثل قبل | بقیه توکن‌ها: بدون قیمت ثابت و بدون نمودار
-    const showMarket = false; // درخواست کاربر: در صفحه جزئیات هیچ قیمت یا نموداری نمایش داده نشود
+    const showMarket = !!token.isNative && (token.priceUSD > 0);
 
     const statsHtml = showMarket
         ? `<div class="token-stats-grid"><div class="token-stat-item"><div class="token-stat-label">${t('currentPrice')}</div><div class="token-stat-value gold">$${token.priceUSD.toFixed(4)}</div></div><div class="token-stat-item"><div class="token-stat-label">${t('change24h')}</div><div class="token-stat-value ${changeClass === 'up' ? 'green' : 'red'}">${changeSign}${(token.change24h || 0).toFixed(2)}%</div></div><div class="token-stat-item"><div class="token-stat-label">${t('yourBalance')}</div><div class="token-stat-value">${formatTokenBalance(token.balance)}</div></div><div class="token-stat-item"><div class="token-stat-label">${t('tokenValue')}</div><div class="token-stat-value green">$${formatUSD(token.valueUSD || 0)}</div></div></div>`
@@ -4320,94 +4172,18 @@ async function saveWallets() { try { await walletsDB.setItem('foxWallets', state
 function openWalletListModal() { renderWalletListModal(); document.getElementById('walletListModal').classList.remove('closed'); }
 function closeWalletListModal() { document.getElementById('walletListModal').classList.add('closed'); closeWalletMenu(); }
 
-function escapeHTML(v){return String(v??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[c]));}
 function renderWalletListModal() {
     const container = document.getElementById('walletListContainer');
     if (!container) return;
+    if (state.wallets.length === 0) { container.innerHTML = `<div class="empty-state">${t('noWallets')}</div>`; return; }
     let html = '';
-    const foxMode = (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain');
-
-    // Avalanche wallets
     state.wallets.forEach((wallet, index) => {
-        const isActive = !foxMode && index === state.activeWalletIndex;
+        const isActive = index === state.activeWalletIndex;
         const initial = (wallet.name || 'W').charAt(0).toUpperCase();
-        const addr = wallet.address || '';
-        html += `<div class="wallet-item-row ${isActive ? 'active' : ''}"><div class="wallet-avatar" onclick="switchWalletFromList(${index})">${initial}</div><div class="wallet-details" onclick="switchWalletFromList(${index})"><div class="wallet-name">${wallet.name || 'Wallet ' + (index + 1)} <span style="font-size:0.65rem;opacity:.7">AVAX</span></div><div class="wallet-addr-short">${addr.slice(0, 8)}...${addr.slice(-6)}</div></div>${isActive ? `<span class="wallet-active-badge">${t('activeBadge')}</span>` : ''}<button class="wallet-menu-btn" onclick="event.stopPropagation(); openWalletMenu(${index}, this)">⋮</button></div>`;
+        html += `<div class="wallet-item-row ${isActive ? 'active' : ''}"><div class="wallet-avatar" onclick="switchWalletFromList(${index})">${initial}</div><div class="wallet-details" onclick="switchWalletFromList(${index})"><div class="wallet-name">${wallet.name || 'Wallet ' + (index + 1)}</div><div class="wallet-addr-short">${wallet.address.slice(0, 8)}...${wallet.address.slice(-6)}</div></div>${isActive ? `<span class="wallet-active-badge">${t('activeBadge')}</span>` : ''}<button class="wallet-menu-btn" onclick="event.stopPropagation(); openWalletMenu(${index}, this)">⋮</button></div>`;
     });
-
-    // Foxchain wallet (separate) — shown in same list
-    (async () => {
-      try {
-        if (typeof walletsDB === 'undefined') return;
-        const rec = await walletsDB.getItem('foxchainWallets');
-        const fox = rec ? (Array.isArray(rec) ? rec[0] : rec) : null;
-        if (!fox || !fox.address) {
-          if (!html) container.innerHTML = `<div class="empty-state">${t('noWallets')}</div>`;
-          return;
-        }
-        const isActive = foxMode;
-        const name = fox.name || 'Foxchain';
-        const addr = fox.address;
-        const row = `<div class="wallet-item-row foxchain-wallet-row ${isActive ? 'active' : ''}"><div class="wallet-avatar foxchain-wallet-avatar" onclick="switchToFoxchainWallet()"><img src="https://raw.githubusercontent.com/Manirahbari/image/refs/heads/main/file_000000002f94824689c8ee58d4425073.png" alt="Foxchain" onerror="this.parentElement.textContent='F'"/></div><div class="wallet-details" onclick="switchToFoxchainWallet()"><div class="wallet-name">${escapeHTML(name)}</div><div class="wallet-addr-short">${addr.slice(0, 10)}...${addr.slice(-6)}</div></div>${isActive ? `<span class="wallet-active-badge">${t('activeBadge')}</span>` : ''}<button class="wallet-menu-btn" onclick="event.stopPropagation();openFoxWalletMenu(this)" title="گزینه‌های والت" aria-label="گزینه‌های والت">⋮</button></div>`;
-        container.innerHTML = html + row;
-      } catch (e) {
-        container.innerHTML = html || `<div class="empty-state">${t('noWallets')}</div>`;
-      }
-    })();
-
-    if (html) container.innerHTML = html;
-    else container.innerHTML = `<div class="empty-state">${t('noWallets')}</div>`;
+    container.innerHTML = html;
 }
-
-async function switchToFoxchainWallet() {
-    try {
-      if (typeof Foxchain === 'undefined') return;
-      if (!Foxchain.rpc) setFoxchainRpc('https://foxchain-production.up.railway.app');
-      const ok = state.currentPassword ? await unlockFoxchainWithPassword(state.currentPassword) : false;
-      if (!ok && state.unlocked && state.currentPassword) {
-        showNotification('error', '❌', 'باز کردن والت Foxchain ناموفق');
-        return;
-      }
-      if (!ok) {
-        // اگر رمز نشست نیست، از همان مسیر تأیید هویت
-        const pass = typeof verifyIdentityForNewWallet === 'function' ? await verifyIdentityForNewWallet() : null;
-        if (!pass) return;
-        const ok2 = await unlockFoxchainWithPassword(pass);
-        if (!ok2) { showNotification('error', '❌', 'رمز نادرست یا والت Fox نیست'); return; }
-      }
-      Foxchain.mode = 'foxchain';
-      localStorage.setItem('foxchainMode', 'foxchain');
-      closeWalletListModal();
-      if (typeof applyChainModeUI === 'function') applyChainModeUI();
-      if (typeof refreshFoxchainUI === 'function') await refreshFoxchainUI();
-      showNotification('success', '🦊', 'والت Foxchain فعال شد');
-    } catch (e) {
-      showNotification('error', '❌', e.message || String(e));
-    }
-}
-
-function openFoxWalletMenu(btn) {
-    closeWalletMenu();
-    const menu = document.createElement('dialog');
-    menu.id = 'walletMenuDropdown';
-    menu.className = 'wallet-menu-dropdown';
-    menu.setAttribute('dir', currentLang === 'fa' ? 'rtl' : 'ltr');
-    menu.innerHTML = `<div class="fox-menu-heading">🦊 ${currentLang === 'fa' ? 'کیف پول Fox' : 'Fox Wallet'}</div>
-      <button type="button" class="menu-item" data-fox-action="rename">✏️ ${currentLang === 'fa' ? 'تغییر نام' : 'Rename'}</button>
-      <button type="button" class="menu-item" data-fox-action="recovery">🔑 ${currentLang === 'fa' ? 'مشاهده کد بازیابی' : 'Show recovery code'}</button>
-      <button type="button" class="menu-item wallet-menu-cancel" data-fox-action="close">${currentLang === 'fa' ? 'بستن' : 'Close'}</button>`;
-    menu.addEventListener('click', e => {
-      const action = e.target.closest('[data-fox-action]')?.dataset.foxAction;
-      if (!action) return;
-      closeWalletMenu();
-      if (action === 'rename') renameFoxWallet();
-      if (action === 'recovery') showFoxRecovery();
-    });
-    menu.addEventListener('cancel', e => { e.preventDefault(); closeWalletMenu(); });
-    document.body.appendChild(menu);
-    try { menu.showModal(); } catch(e) { menu.setAttribute('open',''); }
-}
-window.openFoxWalletMenu = openFoxWalletMenu;
 
 function closeWalletMenu() {
     const menu = document.getElementById('walletMenuDropdown');
@@ -4442,19 +4218,7 @@ function closeWalletMenuOnOutsideClick(e) { const menu = document.getElementById
 
 async function switchWalletFromList(index) {
     closeWalletListModal();
-    // خروج از حالت Foxchain هنگام انتخاب والت Avalanche
-    if (typeof Foxchain !== 'undefined') {
-        Foxchain.mode = 'avalanche';
-        localStorage.setItem('foxchainMode', 'avalanche');
-        if (typeof applyChainModeUI === 'function') applyChainModeUI();
-        document.querySelectorAll('.hero-action-btn.swap').forEach(btn=>{ btn.style.opacity = ''; btn.title = ''; });
-        const mint = document.getElementById('foxMintPanel'); if (mint) mint.classList.add('hidden');
-        const heroLabel = document.querySelector('.hero-label'); if (heroLabel) heroLabel.textContent = '';
-    }
-    if (index === state.activeWalletIndex && (typeof Foxchain === 'undefined' || Foxchain.mode === 'avalanche')) {
-        if (typeof loadAllTokenBalances === 'function') await loadAllTokenBalances(true);
-        return;
-    }
+    if (index === state.activeWalletIndex) return;
     const wallet = state.wallets[index]; if (!wallet) return;
     try {
         if (state.unlocked && state.currentPassword) {
@@ -4519,8 +4283,6 @@ async function confirmDeleteWallet() {
 function openAddWalletFromList() {
     closeWalletListModal(); document.getElementById('addWalletModal').classList.remove('closed');
     document.getElementById('addWalletOptions').classList.remove('hidden'); document.getElementById('addCreateSection').classList.add('hidden');
-    const afc=document.getElementById('addFoxCreateSection'); if(afc) afc.classList.add('hidden');
-    const afi=document.getElementById('addFoxImportSection'); if(afi) afi.classList.add('hidden');
     document.getElementById('addVerifySection').classList.add('hidden'); document.getElementById('addPasswordSection').classList.add('hidden'); document.getElementById('addImportSection').classList.add('hidden');
 }
 
@@ -4595,8 +4357,6 @@ document.addEventListener('visibilitychange', function () {
 // NFTs
 // ═══════════════════════════════════════════════════════════════
 async function loadAllNFTs(forceFetch = false) {
-    if (typeof Foxchain !== "undefined" && Foxchain.mode === "foxchain") { return; }
-
     if (!state.address) return;
     const walletKey = state.address.toLowerCase();
     const cacheKey = 'foxCachedNFTs_' + walletKey;
@@ -4613,11 +4373,27 @@ async function loadAllNFTs(forceFetch = false) {
         return nfts;
     };
 
-    // سیاست همگام‌سازی: اطلاعات ذخیره‌شده فقط برای مقایسه/کشف شناسه‌هاست؛
-    // تا قبل از دریافت پاسخ تازه از بلاکچین، هرگز به UI نمایش داده نمی‌شود.
+    if (!forceFetch) {
+        try {
+            const cached = await nftImageDB.getItem(cacheKey);
+            if (cached) {
+                state.allNFTs = applyLivePrices(cached);
+                renderNFTs(state.allNFTs);
+                renderHeroBalance();
+                syncFoxWidgetSnapshot();
+                return;
+            }
+        } catch (e) {}
+    }
+
     if (!state.provider) {
-        state.allNFTs = [];
-        renderNFTs([]);
+        try {
+            const cached = await nftImageDB.getItem(cacheKey);
+            if (cached) {
+                state.allNFTs = applyLivePrices(cached);
+                renderNFTs(state.allNFTs);
+            }
+        } catch (e) {}
         return;
     }
 
@@ -4633,7 +4409,7 @@ async function loadAllNFTs(forceFetch = false) {
         const mintedMap = {};
         for (const contractInfo of CONFIG.nftContracts) {
             const contractAddress = contractInfo.address.toLowerCase();
-            let discoveredIds = await fetchMintedERC1155Ids(contractInfo, true);
+            let discoveredIds = await fetchMintedERC1155Ids(contractInfo);
 
             // اگر فهرست کلکسیون موقتاً در دسترس نبود، از انتقال‌های واقعی و کش قبلی کمک می‌گیریم.
             const cachedNFTs = await nftImageDB.getItem(cacheKey).catch(() => []) || [];
@@ -4706,17 +4482,15 @@ async function loadAllNFTs(forceFetch = false) {
  * در صورت نبودن فهرست ایندکسر، رویدادهای استاندارد TransferSingle/TransferBatch
  * با from=0 را از بلاک استقرار قرارداد بررسی می‌کند.
  */
-async function fetchMintedERC1155Ids(contractInfo, forceFetch = false) {
+async function fetchMintedERC1155Ids(contractInfo) {
     const address = contractInfo.address.toLowerCase();
     const cacheKey = 'foxMintedERC1155Ids_' + address;
-    if (!forceFetch) {
-        try {
-            const cached = await settingsDB.getItem(cacheKey);
-            if (cached && Array.isArray(cached.ids) && Date.now() - cached.savedAt < 6 * 60 * 60 * 1000) {
-                return cached.ids.map(String);
-            }
-        } catch (e) {}
-    }
+    try {
+        const cached = await settingsDB.getItem(cacheKey);
+        if (cached && Array.isArray(cached.ids) && Date.now() - cached.savedAt < 6 * 60 * 60 * 1000) {
+            return cached.ids.map(String);
+        }
+    } catch (e) {}
 
     const baseUrls = [...new Set([CONFIG.avaCloud.baseUrl, 'https://data-api.avax.network'])];
     for (const baseUrl of baseUrls) {
@@ -4939,8 +4713,6 @@ async function addTxToHistory(tx) {
 
 // ✅ اصلاح #8: دکمه «نمایش همه» فعال شد
 async function renderTxHistory() {
-    if (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain') { if (typeof refreshFoxchainUI==='function') refreshFoxchainUI(); return; }
-
     const container = document.getElementById('txHistory');
     const showAllBtn = document.getElementById('showAllTxBtn');
     if (!container) return;
@@ -4957,14 +4729,14 @@ async function renderTxHistory() {
 
 async function renderTxItem(tx, index) {
     const isIncoming = tx.direction === 'in'; const directionClass = isIncoming ? 'incoming' : 'outgoing'; let iconHtml = '', titleHtml = '', amountHtml = '';
-    if (tx.type === 'avax') { iconHtml = `<div class="tx-image placeholder">${tx.image ? `<img src="${tx.image}"/>` : '🔺'}</div>`; titleHtml = 'Avalanche C-Chain'; const amountStr = isIncoming ? `+${formatAmount(tx.value)} AVAX` : `-${formatAmount(tx.value)} AVAX`; amountHtml = `<div class="tx-sub ${isIncoming ? 'amount-in' : 'amount-out'}">${amountStr}</div>`; }
-    else if (tx.type === 'token') { const symbol = tx.tokenSymbol || 'TOKEN'; const tokenLogo = tx.image || tx.tokenImage || ((symbol.toUpperCase()==='FLCY')?'FLCY.png':(symbol.toUpperCase()==='AVAX'?'avax.png':'')); iconHtml = `<div class="tx-image placeholder">${tokenLogo ? `<img src="${tokenLogo}" style="width:100%;height:100%;object-fit:cover;border-radius:12px" onerror="this.parentElement.textContent='🪙'"/>` : '🪙'}</div>`; titleHtml = (isIncoming ? 'دریافت ' : 'ارسال ') + (tx.tokenName || symbol); const amountStr = isIncoming ? `+${formatTokenBalance(tx.value)} ${symbol}` : `-${formatTokenBalance(tx.value)} ${symbol}`; amountHtml = `<div class="tx-sub ${isIncoming ? 'amount-in' : 'amount-out'}">${amountStr}</div>`; }
+    if (tx.type === 'avax') { iconHtml = isIncoming ? '📥' : '📤'; titleHtml = isIncoming ? t('typeReceiveAVAX') : t('typeSendAVAX'); const amountStr = isIncoming ? `+${formatAmount(tx.value)} AVAX` : `-${formatAmount(tx.value)} AVAX`; amountHtml = `<div class="tx-sub ${isIncoming ? 'amount-in' : 'amount-out'}">${amountStr}</div>`; }
+    else if (tx.type === 'token') { iconHtml = isIncoming ? '📥' : '📤'; const symbol = tx.tokenSymbol || 'TOKEN'; titleHtml = (isIncoming ? '📥 ' : '📤 ') + symbol; const amountStr = isIncoming ? `+${formatTokenBalance(tx.value)} ${symbol}` : `-${formatTokenBalance(tx.value)} ${symbol}`; amountHtml = `<div class="tx-sub ${isIncoming ? 'amount-in' : 'amount-out'}">${amountStr}</div>`; }
     else if (tx.type === 'nft') {
         let displayImage = null; const contractAddr = tx.contract || tx.contractAddress;
         if (contractAddr) { const ci = CONFIG.nftContracts.find(c => c.address.toLowerCase() === contractAddr.toLowerCase()); if (ci && ci.image) displayImage = ci.image; }
         if (!displayImage && tx.image) displayImage = tx.image;
         iconHtml = displayImage ? `<img src="${displayImage}" class="tx-image" onerror="this.outerHTML='&lt;div class=\\'tx-image placeholder\\'&gt;🎨&lt;/div&gt;'" />` : `<div class="tx-image placeholder">🎨</div>`;
-        const nftInfo = tx.nftName || `NFT #${tx.tokenId}`; titleHtml = nftInfo; amountHtml = `<div class="tx-sub">${currentLang==='en' ? (isIncoming ? 'Received' : 'Sent') : (isIncoming ? 'دریافت' : 'ارسال')} · ${tx.collection || 'NFT'} × ${tx.amount || 1}</div>`;
+        titleHtml = isIncoming ? t('typeReceiveNFT') : t('typeSendNFT'); const nftInfo = tx.nftName || `NFT #${tx.tokenId}`; amountHtml = `<div class="tx-sub">${nftInfo} × ${tx.amount || 1}</div>`;
     } else if (tx.type === 'swap') { iconHtml = '🔄'; titleHtml = t('typeSwap'); amountHtml = `<div class="tx-sub">${formatAmount(tx.fromAmount)} ${tx.fromSymbol} → ${formatAmount(tx.toAmount)} ${tx.toSymbol}</div>`; }
     const dateStr = formatTime(tx.timestamp);
     return `<div class="tx-item ${directionClass}" onclick="openTxDetail(${index})">${tx.type === 'nft' ? iconHtml : `<div class="tx-icon ${directionClass}">${iconHtml}</div>`}<div class="tx-info"><div class="tx-title">${titleHtml}</div>${amountHtml}<div class="tx-date">🕐 ${dateStr}</div></div></div>`;
@@ -4989,7 +4761,7 @@ async function openTxDetail(index) {
     const tx = state.txHistory[index]; if (!tx) return; const isIncoming = tx.direction === 'in'; const body = document.getElementById('txDetailContent'); let contentHtml = '';
     if (tx.type === 'avax' || tx.type === 'token') {
         const amountSign = isIncoming ? '+' : '-'; const amountColor = isIncoming ? 'green' : 'red'; const symbol = tx.tokenSymbol || 'AVAX'; const amountVal = tx.value;
-        contentHtml = `<div class="success-icon" style="background: ${isIncoming ? 'linear-gradient(135deg, var(--accent-success), #22c55e)' : 'linear-gradient(135deg, var(--accent-primary), #d63652)'};">${isIncoming ? '📥' : '📤'}</div><div class="success-title" style="color: var(--accent-${isIncoming ? 'success' : 'primary'});">${isIncoming ? '📥 ' + symbol : '📤 ' + symbol}</div><div class="success-sub">${formatTime(tx.timestamp)}</div><div class="detail-row"><span class="detail-label">${t('detailValue')}</span><span class="detail-value ${amountColor}">${amountSign}${formatTokenBalance(amountVal)} ${symbol}</span></div><div class="detail-row"><span class="detail-label">${t('detailFrom')}</span><span class="detail-value" title="${tx.from}">${fullAddr(tx.from)}</span></div><div class="detail-row"><span class="detail-label">${t('detailTo')}</span><span class="detail-value" title="${tx.to}">${fullAddr(tx.to)}</span></div>${tx.gasFee ? `<div class="detail-row"><span class="detail-label">${t('detailGas')}</span><span class="detail-value gold">${tx.gasFee} AVAX</span></div>` : ''}<div class="detail-row"><span class="detail-label">${t('detailTime')}</span><span class="detail-value white">${formatTime(tx.timestamp)}</span></div>${tx.network ? `<div class="detail-row"><span class="detail-label">${currentLang==='en'?'Network':'شبکه'}</span><span class="detail-value white">${tx.network}</span></div>` : '<div class="detail-row"><span class="detail-label">Network</span><span class="detail-value white">Avalanche</span></div>'}${tx.status ? `<div class="detail-row"><span class="detail-label">${currentLang==='en'?'Status':'وضعیت'}</span><span class="detail-value white">${tx.status}</span></div>` : ''}${tx.blockNumber ? `<div class="detail-row"><span class="detail-label">شماره بلاک</span><span class="detail-value white">${tx.blockNumber}</span></div>` : ''}${tx.confirmations !== undefined ? `<div class="detail-row"><span class="detail-label">تأییدها</span><span class="detail-value white">${tx.confirmations}</span></div>` : ''}${tx.contractAddress ? `<div class="detail-row"><span class="detail-label">قرارداد توکن</span><span class="detail-value white" style="word-break:break-all">${tx.contractAddress}</span></div>` : ''}${tx.nonce !== undefined ? `<div class="detail-row"><span class="detail-label">Nonce</span><span class="detail-value white">${tx.nonce}</span></div>` : ''}<div class="hash-row"><span class="hash-label">${t('detailHash')}</span><span class="hash-value" onclick="copyTxHash('${tx.hash}')">${tx.hash.slice(0, 12)}...${tx.hash.slice(-8)}</span><button class="hash-copy-btn" onclick="copyTxHash('${tx.hash}')">📋</button></div>`;
+        contentHtml = `<div class="success-icon" style="background: ${isIncoming ? 'linear-gradient(135deg, var(--accent-success), #22c55e)' : 'linear-gradient(135deg, var(--accent-primary), #d63652)'};">${isIncoming ? '📥' : '📤'}</div><div class="success-title" style="color: var(--accent-${isIncoming ? 'success' : 'primary'});">${isIncoming ? '📥 ' + symbol : '📤 ' + symbol}</div><div class="success-sub">${formatTime(tx.timestamp)}</div><div class="detail-row"><span class="detail-label">${t('detailValue')}</span><span class="detail-value ${amountColor}">${amountSign}${formatTokenBalance(amountVal)} ${symbol}</span></div><div class="detail-row"><span class="detail-label">${t('detailFrom')}</span><span class="detail-value" title="${tx.from}">${fullAddr(tx.from)}</span></div><div class="detail-row"><span class="detail-label">${t('detailTo')}</span><span class="detail-value" title="${tx.to}">${fullAddr(tx.to)}</span></div>${tx.gasFee ? `<div class="detail-row"><span class="detail-label">${t('detailGas')}</span><span class="detail-value gold">${tx.gasFee} AVAX</span></div>` : ''}<div class="detail-row"><span class="detail-label">${t('detailTime')}</span><span class="detail-value white">${formatTime(tx.timestamp)}</span></div><div class="hash-row"><span class="hash-label">${t('detailHash')}</span><span class="hash-value" onclick="copyTxHash('${tx.hash}')">${tx.hash.slice(0, 12)}...${tx.hash.slice(-8)}</span><button class="hash-copy-btn" onclick="copyTxHash('${tx.hash}')">📋</button></div>`;
     } else if (tx.type === 'nft') {
         let displayImage = null; const contractAddr = tx.contract || tx.contractAddress;
         if (contractAddr) { const ci = CONFIG.nftContracts.find(c => c.address.toLowerCase() === contractAddr.toLowerCase()); if (ci && ci.image) displayImage = ci.image; }
@@ -5000,16 +4772,6 @@ async function openTxDetail(index) {
         contentHtml = `<div class="success-icon" style="background: linear-gradient(135deg, var(--accent-primary), #d63652);">🔄</div><div class="success-title" style="color: var(--accent-primary);">${t('typeSwap')}</div><div class="success-sub">${formatTime(tx.timestamp)}</div><div class="detail-row"><span class="detail-label">💰 ${t('from')}</span><span class="detail-value red">-${formatAmount(tx.fromAmount)} ${tx.fromSymbol}</span></div><div class="detail-row"><span class="detail-label">📥 ${t('to')}</span><span class="detail-value green">+${formatAmount(tx.toAmount)} ${tx.toSymbol}</span></div><div class="detail-row"><span class="detail-label">⛽ ${t('fee')}</span><span class="detail-value gold">${tx.gasFee || '0'} AVAX</span></div><div class="detail-row"><span class="detail-label">${t('detailTime')}</span><span class="detail-value white">${formatTime(tx.timestamp)}</span></div><div class="hash-row"><span class="hash-label">${t('detailHash')}</span><span class="hash-value" onclick="copyTxHash('${tx.hash}')">${tx.hash.slice(0, 12)}...${tx.hash.slice(-8)}</span><button class="hash-copy-btn" onclick="copyTxHash('${tx.hash}')">📋</button></div>`;
     }
     body.innerHTML = contentHtml; document.getElementById('txDetailModal').classList.remove('closed');
-}
-function openFoxTxDetail(index) {
-    const tx=(window.__foxTxItems||[])[index]; if(!tx) return;
-    const body=document.getElementById('txDetailContent'), modal=document.getElementById('txDetailModal'); if(!body||!modal)return;
-    const esc=v=>String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const kind=tx.type||tx.token||'تراکنش Foxchain';
-    const fields=[['نوع',kind],['از',tx.from||tx.sender],['به',tx.to||tx.receiver],['مقدار',tx.amount],['توکن',tx.symbol||tx.token],['شناسه توکن / NFT',tx.tokenId||tx.nftId||tx.versionId],['قرارداد',tx.contract||tx.itemContract],['سازنده / مینت‌کننده',tx.creator||tx.minter],['مالک',tx.owner],['شماره بلاک',tx.index??tx.blockIndex],['زمان',tx.ts?new Date(tx.ts).toLocaleString():tx.timestamp?new Date(tx.timestamp*1000).toLocaleString():'—'],['شناسه تراکنش',tx.hash||tx.txHash||tx.id]];
-    const image=tx.imageUrl||tx.image||tx.tokenImage||'';
-    body.innerHTML=`${image?`<div class="detail-nft-image" style="width:88px;height:88px;overflow:hidden;margin:0 auto 14px"><img src="${esc(image)}" style="width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'"></div>`:`<div class="success-icon">${/nft|mint/i.test(String(kind))?'🎨':'🪙'}</div>`}<div class="success-title">${esc(kind)}</div><div class="success-sub">شبکه Foxchain</div>${fields.filter(x=>x[1]!==undefined&&x[1]!==null&&x[1]!=='').map(([k,v])=>`<div class="detail-row"><span class="detail-label">${esc(k)}</span><span class="detail-value white" style="direction:auto;word-break:break-all">${esc(v)}</span></div>`).join('')}`;
-    modal.classList.remove('closed');
 }
 function closeTxDetailModal() { document.getElementById('txDetailModal').classList.add('closed'); }
 async function copyTxHash(hash) { const ok = await copyToClipboard(hash); if (ok) toast(t('hashCopied')); }
@@ -5070,26 +4832,16 @@ else foxInstallOverlayStack();
 // ═══════════════════════════════════════════════════════════════
 // QR / SCANNER / FAVORITES
 // ═══════════════════════════════════════════════════════════════
-function getActiveReceiveAddress() {
-    if (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain') {
-        return (Foxchain.wallet && Foxchain.wallet.address) || null;
-    }
-    return state.address || null;
-}
 function showQRCode() {
-    const addr = getActiveReceiveAddress();
-    if (!addr) { showNotification('error', '❌', t('notConnected')); return; }
+    if (!state.address) { showNotification('error', '❌', t('notConnected')); return; }
     const modal = document.getElementById('qrModal'); const addressText = document.getElementById('qrAddressText'); const qrContainer = document.getElementById('qrContainer');
-    if (!modal || !qrContainer) return; openFullPage('qrModal'); addressText.textContent = addr; qrContainer.innerHTML = '';
+    if (!modal || !qrContainer) return; openFullPage('qrModal'); addressText.textContent = state.address; qrContainer.innerHTML = '';
     if (typeof QRCode === 'undefined') { qrContainer.innerHTML = `<div style="color:#e94560;padding:20px;text-align:center;">${t('qrNotLoaded')}</div>`; return; }
-    try { new QRCode(qrContainer, { text: addr, width: 240, height: 240, colorDark: '#000000', colorLight: '#ffffff', correctLevel: QRCode.CorrectLevel.M }); }
+    try { new QRCode(qrContainer, { text: state.address, width: 240, height: 240, colorDark: '#000000', colorLight: '#ffffff', correctLevel: QRCode.CorrectLevel.M }); }
     catch (e) { qrContainer.innerHTML = `<div style="color:#e94560;padding:20px;text-align:center;">${t('qrError')}: ${e.message}</div>`; }
 }
 function closeQRModal() { closeFullPage('qrModal'); }
-async function copyQrAddress() {
-    const addr = getActiveReceiveAddress();
-    if (addr) { const ok = await copyToClipboard(addr); if (ok) toast(t('copied')); }
-}
+async function copyQrAddress() { if (state.address) { const ok = await copyToClipboard(state.address); if (ok) toast(t('copied')); } }
 
 async function startQRScanner(target) {
     if (typeof Html5Qrcode === 'undefined') { showNotification('error', '❌', t('scannerNotLoaded')); return; }
@@ -5129,88 +4881,41 @@ function openScannerForSend() { startQRScanner('send-token'); }
 function openScannerForNFT() { startQRScanner('send-nft'); }
 function scanQRForFavorite() { startQRScanner('favorite'); }
 
-function getFavoritesNetwork() { return (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain') ? 'foxchain' : 'avalanche'; }
-function getFavoritesOwner() { return getFavoritesNetwork()==='foxchain' ? String((Foxchain.wallet&&Foxchain.wallet.address)||(state.address||'unknown')).toLowerCase() : String(state.address||'unknown').toLowerCase(); }
-function getFavoritesKey() { return 'foxFavorites_' + getFavoritesNetwork() + '_' + getFavoritesOwner(); }
-async function loadFavorites() {
-    try {
-        const key = getFavoritesKey(); let data = await favoritesDB.getItem(key);
-        if (!Array.isArray(data)) {
-            data = [];
-            const legacyKey = 'foxFavorites_' + String(state.address||'unknown').toLowerCase();
-            const legacy = await favoritesDB.getItem(legacyKey);
-            if (Array.isArray(legacy)) {
-                const network = getFavoritesNetwork();
-                data = legacy.filter(f => (f.network==='foxchain' || String(f.address||'').startsWith('Fox')) === (network==='foxchain'));
-                if (data.length) await favoritesDB.setItem(key, data);
-            }
-        }
-        state.favorites = Array.isArray(data) ? data : [];
-    } catch (e) { state.favorites = []; }
-}
-async function saveFavorites() { try { await favoritesDB.setItem(getFavoritesKey(), state.favorites || []); } catch (e) {} }
-let editingFavoriteIndex = null;
-function showFavorites() { loadFavorites().then(()=>{ updateFavoritesList(); openFullPage('favoritesModal'); }); }
-function showAddFavoriteModal(index = null) {
-    editingFavoriteIndex = Number.isInteger(index) ? index : null;
-    const a=document.getElementById('favNameInput'), b=document.getElementById('favAddressInput');
-    const en=currentLang==='en';
-    if(a)a.value=editingFavoriteIndex!==null?(state.favorites[editingFavoriteIndex]?.name||''):'';
-    if(b)b.value=editingFavoriteIndex!==null?(state.favorites[editingFavoriteIndex]?.address||''):'';
-    const title=document.getElementById('addFavTitle'),desc=document.getElementById('addFavDesc'),save=document.getElementById('addFavSaveBtn');
-    if(title)title.textContent=editingFavoriteIndex!==null?(en?'✏️ Edit address':'✏️ ویرایش آدرس'):(en?'➕ Save new address':'➕ ذخیره آدرس جدید');
-    if(desc)desc.textContent=en?'Add a clear contact name and verify the network address.':'نام مخاطب را وارد کنید و آدرس شبکه را بررسی کنید.';
-    if(save)save.textContent=editingFavoriteIndex!==null?(en?'Save changes':'ذخیره تغییرات'):(en?'Save address':'ذخیره آدرس');
-    if(a)a.placeholder=en?'Contact name (e.g. Exchange)':'نام مخاطب (مثلاً صرافی)';
-    if(b)b.placeholder=en?(getFavoritesNetwork()==='foxchain'?'Foxchain address':'Avalanche 0x address'):(getFavoritesNetwork()==='foxchain'?'آدرس Foxchain':'آدرس Avalanche با 0x');
-    const cancel=document.getElementById('addFavCancelBtn');if(cancel)cancel.textContent=en?'Cancel':'لغو';
-    document.getElementById('addFavoriteModal').classList.remove('closed');
-}
-function closeAddFavorite() { document.getElementById('addFavoriteModal').classList.add('closed'); editingFavoriteIndex=null; }
-function closeFavorites() { closeFullPage('favoritesModal'); document.getElementById('favoritesModal').classList.add('closed'); }
-async function saveFavorite() {
-    const name=(document.getElementById('favNameInput')?.value||'').trim();
-    const address=(document.getElementById('favAddressInput')?.value||'').trim();
-    const en=currentLang==='en';
-    if(!name || !address){ toast(en?'Enter both a contact name and address':'نام و آدرس را وارد کنید'); return; }
-    const network=getFavoritesNetwork();
-    const valid=network==='foxchain' ? /^Fox[a-zA-Z0-9]{20,}$/.test(address) : /^0x[a-fA-F0-9]{40}$/.test(address);
-    if(!valid){ toast(network==='foxchain'?(en?'Enter a valid Foxchain address':'آدرس معتبر Foxchain وارد کنید'):(en?'Enter a valid 0x address':'آدرس معتبر 0x وارد کنید')); return; }
-    if(!Array.isArray(state.favorites)) state.favorites=[];
-    const duplicate=state.favorites.findIndex((f,i)=>i!==editingFavoriteIndex && String(f.address).toLowerCase()===address.toLowerCase() && (f.network||'avalanche')===network);
-    if(duplicate!==-1){ toast(en?'This address is already saved':'این آدرس قبلاً ذخیره شده است'); return; }
-    if(editingFavoriteIndex!==null && state.favorites[editingFavoriteIndex]) state.favorites[editingFavoriteIndex]={...state.favorites[editingFavoriteIndex],name,address,network};
-    else state.favorites.push({name,address,network,createdAt:Date.now()});
-    await saveFavorites(); closeAddFavorite(); updateFavoritesList(); toast(en?'Address saved':'آدرس ذخیره شد');
-}
+function getFavoritesKey() { return 'foxFavorites_' + (state.address || 'unknown').toLowerCase(); }
+async function loadFavorites() { try { const data = await favoritesDB.getItem(getFavoritesKey()); state.favorites = data ? data : []; } catch (e) { state.favorites = []; } }
+async function saveFavorites() { try { await favoritesDB.setItem(getFavoritesKey(), state.favorites); } catch (e) {} }
 function updateFavoritesList() {
     const container = document.getElementById('favoritesList'); if (!container) return;
-    const en=currentLang==='en';
     const titleEl = document.getElementById('favoritesModalTitle'); const descEl = document.getElementById('favoritesModalDesc'); const addBtn = document.getElementById('addFavBtn');
-    if (titleEl) titleEl.textContent = en?'⭐ Address Book':'⭐ دفترچه آدرس';
-    if (descEl) {descEl.style.display='block';descEl.textContent=en?'Trusted recipients, organized by network':'مخاطبان مورداعتماد، دسته‌بندی‌شده بر اساس شبکه';}
-    if (addBtn) addBtn.textContent=en?'＋ Add address':'＋ افزودن آدرس';
-    if (addBtn) addBtn.style.display = 'block';
-    const foxMode = getFavoritesNetwork() === 'foxchain';
-    const list = (state.favorites || []).filter(fav => (fav.network === 'foxchain' || String(fav.address||'').startsWith('Fox')) === foxMode);
-    const esc = v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    if (!list.length) { container.innerHTML = `<div class="empty-state">${en?'No saved addresses for this network yet':'هنوز آدرسی برای این شبکه ذخیره نشده است'}</div>`; return; }
+    if (titleEl) titleEl.textContent = t('favoritesTitle'); if (descEl) descEl.textContent = t('favoritesDesc'); if (addBtn) addBtn.style.display = 'block';
+    if (!state.favorites || state.favorites.length === 0) { container.innerHTML = `<div class="empty-state">${t('noFavorites')}</div>`; return; }
     let html = '';
-    list.forEach((fav) => {
-        const index = state.favorites.indexOf(fav); const safeAddr = esc(fav.address);
-        html += `<div class="favorite-item"><div class="fav-info"><div class="fav-name">${esc(fav.name|| (en?'Unnamed':'بدون نام'))}<span class="fav-network">${foxMode?'FOXCHAIN':'AVALANCHE'}</span></div><div class="fav-address">${safeAddr}</div></div><div class="fav-actions">${state.favoritesForTarget?`<button title="${en?'Use address':'استفاده از آدرس'}" aria-label="${en?'Use address':'استفاده از آدرس'}" onclick="event.stopPropagation();pickFavorite('${esc(fav.address).replace(/'/g,"\'")}')">➜</button>`:''}<button title="${en?'Copy':'کپی'}" aria-label="${en?'Copy':'کپی'}" onclick="event.stopPropagation();copyFavoriteAddress('${esc(fav.address).replace(/'/g,"\'")}')">⧉</button><button title="${en?'Edit':'ویرایش'}" aria-label="${en?'Edit':'ویرایش'}" onclick="event.stopPropagation();showAddFavoriteModal(${index})">✎</button><button title="${en?'Delete':'حذف'}" aria-label="${en?'Delete':'حذف'}" onclick="event.stopPropagation();deleteFavorite(${index})">⌫</button></div></div>`;
+    state.favorites.forEach((fav, index) => {
+        const safeAddr = fav.address.replace(/'/g, "\\'");
+        html += `<div class="favorite-item"><div class="fav-info"><div class="fav-name">${fav.name}</div><div class="fav-address" title="${fav.address}">${fav.address}</div></div><div class="fav-actions"><button class="fav-action-btn" onclick="copyFavoriteAddress('${safeAddr}')">📋</button><button class="fav-action-btn delete" onclick="deleteFavorite(${index})">🗑️</button></div></div>`;
     });
     container.innerHTML = html;
 }
+async function showFavorites() { await loadFavorites(); state.favoritesForTarget = null; updateFavoritesList(); openFullPage('favoritesModal'); }
+function closeFavorites() { closeFullPage('favoritesModal'); state.favoritesForTarget = null; }
+function showAddFavoriteModal() { document.getElementById('favNameInput').value = ''; document.getElementById('favAddressInput').value = ''; openFullPage('addFavoriteModal'); setTimeout(() => document.getElementById('favNameInput')?.focus({preventScroll:true}), 120); }
+function closeAddFavorite() { closeFullPage('addFavoriteModal'); }
+async function saveFavorite() {
+    const name = document.getElementById('favNameInput').value.trim(); const address = document.getElementById('favAddressInput').value.trim();
+    if (!name) { toast(t('favoriteNameRequired'), 'error'); return; }
+    if (!address || !ethers.utils.isAddress(address)) { toast(t('favoriteInvalidAddress'), 'error'); return; }
+    const exists = state.favorites.some(f => f.address.toLowerCase() === address.toLowerCase()); if (exists) { toast(t('favoriteAlreadySaved'), 'error'); return; }
+    state.favorites.push({ name, address, addedAt: Date.now() }); await saveFavorites(); updateFavoritesList(); closeAddFavorite(); toast(t('favoriteAdded'));
+}
 async function deleteFavorite(index) { state.favorites.splice(index, 1); await saveFavorites(); updateFavoritesList(); toast(t('favoriteDeleted')); }
 async function copyFavoriteAddress(address) { const ok = await copyToClipboard(address); if (ok) toast(t('copied')); }
-async function openFavoritesForSend() { state.favoritesForTarget = 'send-token'; await loadFavorites(); const list=state.favorites.filter(f=>((f.network==='foxchain'||String(f.address||'').startsWith('Fox'))===(getFavoritesNetwork()==='foxchain'))); if (!list.length) { showNotification('info', '⭐', t('noFavorites')); return; } showFavoritesPicker(); }
-async function openFavoritesForNFT() { state.favoritesForTarget = 'send-nft'; await loadFavorites(); const list=state.favorites.filter(f=>((f.network==='foxchain'||String(f.address||'').startsWith('Fox'))===(getFavoritesNetwork()==='foxchain'))); if (!list.length) { showNotification('info', '⭐', t('noFavorites')); return; } showFavoritesPicker(); }
+async function openFavoritesForSend() { state.favoritesForTarget = 'send-token'; await loadFavorites(); if (state.favorites.length === 0) { showNotification('info', '⭐', t('noFavorites')); return; } showFavoritesPicker(); }
+async function openFavoritesForNFT() { state.favoritesForTarget = 'send-nft'; await loadFavorites(); if (state.favorites.length === 0) { showNotification('info', '⭐', t('noFavorites')); return; } showFavoritesPicker(); }
 function showFavoritesPicker() {
     const container = document.getElementById('favoritesList'); const modal = document.getElementById('favoritesModal'); const titleEl = document.getElementById('favoritesModalTitle'); const descEl = document.getElementById('favoritesModalDesc'); const addBtn = document.getElementById('addFavBtn');
     if (titleEl) titleEl.textContent = t('favoritesPickerTitle'); if (descEl) descEl.textContent = t('favoritesPickerDesc'); if (addBtn) addBtn.style.display = 'none';
     let html = '';
-    state.favorites.filter(f=>((f.network==='foxchain'||String(f.address||'').startsWith('Fox'))=== (getFavoritesNetwork()==='foxchain'))).forEach(fav => { const safeAddr = fav.address.replace(/'/g, "\\'"); html += `<div class="favorite-item" onclick="pickFavorite('${safeAddr}')" style="cursor:pointer;"><div class="fav-info"><div class="fav-name">${fav.name}</div><div class="fav-address">${fav.address}</div></div><div class="fav-actions"><span style="color:var(--accent-success);font-size:1.2rem;">→</span></div></div>`; });
+    state.favorites.forEach(fav => { const safeAddr = fav.address.replace(/'/g, "\\'"); html += `<div class="favorite-item" onclick="pickFavorite('${safeAddr}')" style="cursor:pointer;"><div class="fav-info"><div class="fav-name">${fav.name}</div><div class="fav-address">${fav.address}</div></div><div class="fav-actions"><span style="color:var(--accent-success);font-size:1.2rem;">→</span></div></div>`; });
     container.innerHTML = html; openFullPage('favoritesModal');
 }
 function pickFavorite(address) { if (state.favoritesForTarget === 'send-token') document.getElementById('tokenSendTo').value = address; else if (state.favoritesForTarget === 'send-nft') document.getElementById('nftSendTo').value = address; toast('✅'); closeFavorites(); }
@@ -5219,27 +4924,9 @@ function pickFavorite(address) { if (state.favoritesForTarget === 'send-token') 
 // SEND MODAL
 // ═══════════════════════════════════════════════════════════════
 function showSendModal() {
-    const isFox = (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain');
-    if (!isFox && !state.signer) { showNotification('error', '❌', t('openWalletFirst')); return; }
-    if (isFox && !(Foxchain.wallet && Foxchain.privateKey)) { showNotification('error', '❌', 'اول والت Foxchain را باز کنید'); return; }
+    if (!state.signer) { showNotification('error', '❌', t('openWalletFirst')); return; }
     document.getElementById('tokenSendTo').value = ''; document.getElementById('tokenAmount').value = ''; document.getElementById('nftSendTo').value = ''; document.getElementById('nftAmount').value = '1';
-    state.selectedNFT = null;
-    if (isFox) {
-        currentSendToken = 'FOX';
-        // در حالت Fox فقط توکن Fox و میم‌ها
-        if (typeof renderFoxSendTokenSelector === 'function') renderFoxSendTokenSelector();
-        else renderSendTokenSelector();
-        // NFT fox از view
-        if (typeof renderFoxSendNFTGrid === 'function') renderFoxSendNFTGrid();
-        switchSendTab('token');
-        // مخفی کردن سواپ در فاکس از طریق status
-        if (typeof status === 'function') status('🦊 ارسال روی Foxchain', 'info');
-    } else {
-        currentSendToken = 'AVAX';
-        renderSendTokenSelector();
-        renderSendNFTGrid();
-        switchSendTab('token');
-    }
+    state.selectedNFT = null; currentSendToken = 'AVAX'; renderSendTokenSelector(); renderSendNFTGrid(); switchSendTab('token');
     openFullPage('sendModal');
 }
 function closeSendModal() { closeFullPage('sendModal'); state.selectedNFT = null; }
@@ -5252,10 +4939,6 @@ function switchSendTab(tab) {
 }
 
 function renderSendTokenSelector() {
-    if (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain') {
-        renderFoxSendTokenSelector();
-        return;
-    }
     const container = document.getElementById('sendTokenSelector'); if (!container) return;
     const tokens = Object.values(tokenBalances).filter(t => t.balance > 0);
     if (tokens.length === 0) { container.innerHTML = `<div class="empty-state" style="padding:8px;">${t('emptyTokens')}</div>`; return; }
@@ -5274,8 +4957,6 @@ function renderSendTokenSelector() {
 function selectSendToken(symbol) { currentSendToken = symbol; renderSendTokenSelector(); }
 
 function renderSendNFTGrid() {
-    if (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain') { renderFoxSendNFTGrid(); return; }
-
     const grid = document.getElementById('sendNFTGrid'); if (!grid) return;
     if (state.allNFTs.length === 0) { grid.innerHTML = `<div class="empty-state" style="grid-column: 1/-1;">${t('noNFTToSend')}</div>`; return; }
     let html = '';
@@ -5290,11 +4971,6 @@ function renderSendNFTGrid() {
 function selectNFTForSend(contract, id, name, image, collection, balance) { state.selectedNFT = { contract, id, name, image, collection, balance }; renderSendNFTGrid(); toast('✅ ' + name); }
 
 function startSendToken() {
-    const isFox = (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain');
-    if (isFox) {
-        startSendFoxToken();
-        return;
-    }
     if (!state.signer) { showNotification('error', '❌', t('openWalletFirst')); return; }
     const to = document.getElementById('tokenSendTo').value.trim(); const amountStr = document.getElementById('tokenAmount').value.trim();
     if (!to || !ethers.utils.isAddress(to)) { showNotification('error', '❌', t('invalidAddress')); return; }
@@ -5308,212 +4984,7 @@ function startSendToken() {
     showConfirmModal();
 }
 
-async function saveFoxchainBiometricCredentials(password){
-  try{
-    if(!isNative || !window.Capacitor?.Plugins?.NativeBiometric || !Foxchain.wallet?.address) return false;
-    const server='fox.wallet.foxchain.'+String(Foxchain.wallet.address).toLowerCase();
-    await window.Capacitor.Plugins.NativeBiometric.setCredentials({username:Foxchain.wallet.address,password,server});
-    return true;
-  }catch(e){console.warn('Foxchain biometric credential save failed',e);return false;}
-}
-async function getFoxchainBiometricCredentials(){
-  try{
-    if(!isNative || !window.Capacitor?.Plugins?.NativeBiometric || !Foxchain.wallet?.address) return null;
-    const server='fox.wallet.foxchain.'+String(Foxchain.wallet.address).toLowerCase();
-    return await window.Capacitor.Plugins.NativeBiometric.getCredentials({server});
-  }catch(e){return null;}
-}
-
-function foxTransactionDialog({title='تأیید تراکنش',subtitle='',rows=[],mode='confirm',hash='',message=''}){
-  return new Promise(resolve=>{
-    const old=document.getElementById('foxTransactionDialog'); if(old) old.remove();
-    const overlay=document.createElement('div'); overlay.id='foxTransactionDialog'; overlay.className='fox-action-overlay show';
-    const esc=v=>String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const rowHtml=rows.map(([k,v])=>`<div style="display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08)"><span style="color:#9ca3af">${esc(k)}</span><b style="text-align:left;direction:ltr;word-break:break-all">${esc(v)}</b></div>`).join('');
-    const progress=mode==='pending'?`<div style="margin:20px auto;width:54px;height:54px;border:4px solid #34343b;border-top-color:#e94368;border-radius:50%;animation:foxTxSpin .8s linear infinite"></div><div style="color:#f5c66a;font-weight:700">تراکنش در حال انجام است</div><p style="color:#aaa;font-size:13px">لطفاً تا دریافت پاسخ شبکه، صفحه را نبندید.</p>`:mode==='success'?`<div style="font-size:48px;margin:12px">✓</div><div style="color:#4ade80;font-weight:800">تراکنش با موفقیت تأیید شد</div><p style="color:#aaa">${esc(message||'تراکنش در شبکه ثبت شد.')}</p>${hash&&hash!=='—'?`<div style="margin-top:12px;padding:12px;background:#080808;border-radius:12px;direction:ltr;word-break:break-all;font-size:12px">${esc(hash)}</div>`:''}`:mode==='error'?`<div style="font-size:44px;margin:12px">!</div><div style="color:#fb7185;font-weight:800">تراکنش ناموفق بود</div><p style="color:#bbb">${esc(message)}</p>`:'';
-    const authEnabled=mode==='confirm';
-    const bioEnabled=authEnabled && typeof Settings!=='undefined' && Settings.getBiometricEnabled() && typeof biometricAvailable!=='undefined' && biometricAvailable;
-    const controls=authEnabled?`<label style="display:block;margin-top:18px;color:#cbd5e1;font-size:13px">رمز عبور کیف پول Foxchain</label><input id="foxTxPassword" type="password" autocomplete="current-password" placeholder="رمز عبور" style="width:100%;box-sizing:border-box;margin-top:8px;padding:14px;border-radius:13px;border:1px solid #ffffff24;background:#080e16;color:#fff;font:inherit"/><div id="foxTxAuthError" style="min-height:20px;color:#fb7185;font-size:12px;margin-top:6px"></div><div style="display:flex;gap:10px;margin-top:12px">${bioEnabled?`<button id="foxTxBiometric" class="btn btn-outline" style="flex:1">👆 اثر انگشت</button>`:''}<button id="foxTxApprove" class="btn btn-success" style="flex:1">🔐 تأیید و ارسال</button></div><button id="foxTxCancel" class="btn btn-outline" style="width:100%;margin-top:10px">انصراف</button>`:`<div style="display:flex;gap:10px;margin-top:22px"><button id="foxTxDone" class="btn btn-success" style="flex:1">متوجه شدم</button></div>`;
-    overlay.innerHTML=`<div class="fox-action-dialog" role="dialog" aria-modal="true" style="max-width:440px;width:100%;border:1px solid rgba(255,255,255,.12);border-radius:26px;background:linear-gradient(155deg,#19192b,#09090d 70%);padding:24px;box-shadow:0 24px 80px #000b"><div style="text-align:center;margin-bottom:18px"><div style="font-size:34px">🦊</div><h2 style="margin:8px 0;color:#fff">${esc(title)}</h2><p style="margin:0;color:#999;font-size:13px">${esc(authEnabled?'برای تأیید، رمز عبور یا اثر انگشت را وارد کنید.':subtitle)}</p></div>${rowHtml}${progress}${controls}</div>`;
-    document.body.appendChild(overlay);
-    const finish=(v)=>{overlay.remove();resolve(v)};
-    if(authEnabled){
-      const approve=async()=>{const pass=overlay.querySelector('#foxTxPassword')?.value||'';const err=overlay.querySelector('#foxTxAuthError');if(!pass){if(err)err.textContent='رمز عبور را وارد کنید';return;}try{const ok=await unlockFoxchainWithPassword(pass);if(!ok)throw new Error('رمز عبور اشتباه است');state.currentPassword=pass;state.unlocked=true;if(bioEnabled)await saveFoxchainBiometricCredentials(pass);finish(true);}catch(e){if(err)err.textContent=e.message||'تأیید هویت انجام نشد';}};
-      overlay.querySelector('#foxTxApprove').onclick=approve;
-      overlay.querySelector('#foxTxCancel').onclick=()=>finish(false);
-      const bio=overlay.querySelector('#foxTxBiometric');if(bio)bio.onclick=async()=>{const err=overlay.querySelector('#foxTxAuthError');try{const verified=await BiometricAuth.verify(t('bioTxPrompt'));if(!verified.success)throw new Error(t('bioFailed'));const creds=await getFoxchainBiometricCredentials();if(!creds?.password)throw new Error('ابتدا یک بار با رمز Foxchain تأیید کنید تا اثر انگشت برای همین والت فعال شود.');const ok=await unlockFoxchainWithPassword(creds.password);if(!ok)throw new Error('رمز ذخیره‌شده با این والت Foxchain مطابقت ندارد؛ با رمز عبور وارد شوید.');state.currentPassword=creds.password;state.unlocked=true;finish(true);}catch(e){if(err)err.textContent=e.message||t('bioFailed');}};
-      overlay.querySelector('#foxTxPassword')?.addEventListener('keydown',e=>{if(e.key==='Enter')approve();});
-      setTimeout(()=>overlay.querySelector('#foxTxPassword')?.focus(),50);
-    }else overlay.querySelector('#foxTxDone').onclick=()=>finish(true);
-  });
-}
-
-async function startSendFoxToken() {
-  let progressShown=false;
-  try {
-    if(!(Foxchain.wallet&&Foxchain.privateKey)){showNotification('error','❌','والت Foxchain باز نیست');return;}
-    const to=document.getElementById('tokenSendTo')?.value.trim();
-    const amountStr=document.getElementById('tokenAmount')?.value.trim();
-    if(!to||!to.startsWith('Fox')){showNotification('error','❌','آدرس Fox نامعتبر است');return;}
-    const amount=Number(amountStr); if(!Number.isFinite(amount)||amount<=0){showNotification('error','❌',t('invalidAmount'));return;}
-    const from=Foxchain.wallet.address; if(to.toLowerCase()===from.toLowerCase()){showNotification('error','❌',t('cantSendToSelf'));return;}
-    const tokenKey=currentSendToken||'FOX';
-    const isNative=tokenKey==='FOX'||tokenKey==='Fox';
-    const meme=Object.values((Foxchain.view||{}).memes||{}).find(m=>String(m.tokenId||m.contract||'')===String(tokenKey));
-    const assetName=isNative?'Fox (Foxchain)':(meme?.name||meme?.symbol||'توکن Foxchain');
-    const ok=await foxTransactionDialog({title:'بررسی و تأیید انتقال',subtitle:'اطلاعات انتقال را پیش از امضا بررسی کنید.',rows:[['دارایی',assetName],['مقدار',String(amount)],['از',from],['به',to],['شبکه','Foxchain']]});
-    if(!ok)return;
-    const pendingKey='foxchainTxLog', walletKey=String(from);
-    let all={};try{all=JSON.parse(localStorage.getItem(pendingKey)||'{}')}catch(_){}
-    const normalizedWalletKey=walletKey.toLowerCase(); all[normalizedWalletKey]=all[normalizedWalletKey]||[];
-    const localId='local-'+Date.now()+'-'+Math.random().toString(36).slice(2,8);
-    const pending={localId,type:'send',assetName,token:tokenKey,amount:String(amount),from,to,ts:Date.now(),status:'pending',imageUrl:meme?.imageUrl||null};
-    all[normalizedWalletKey].unshift(pending);localStorage.setItem(pendingKey,JSON.stringify(all));
-    foxTransactionDialog({title:'تراکنش در حال انجام',subtitle:'درخواست به شبکه Foxchain ارسال می‌شود.',rows:[['دارایی',assetName],['مقدار',String(amount)],['گیرنده',to]],mode:'pending'}).then(()=>{});progressShown=true;
-    const base=(Foxchain.rpc||'').replace(/\/$/,'');
-    async function foxApi(path,body){const r=await fetch(base+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});let j={};try{j=await r.json()}catch(_){}if(!r.ok)throw new Error(j.error||r.statusText||'خطای شبکه');return j;}
-    let result;
-    if(isNative) result=await foxApi('/api/transfer/fox',{from,to,amount:String(amount),privateKey:Foxchain.privateKey});
-    else result=await foxApi('/api/meme/transfer',{tokenId:tokenKey,from,to,amount:String(Math.round(amount*1e8)),privateKey:Foxchain.privateKey});
-    const hash=result.hash||result.txHash||result.transactionHash||result.transaction?.hash||'';
-    all=JSON.parse(localStorage.getItem(pendingKey)||'{}');
-    const row=(all[normalizedWalletKey]||[]).find(x=>x.localId===localId);if(row){row.status='confirmed';row.hash=hash;row.confirmedAt=Date.now();}
-    localStorage.setItem(pendingKey,JSON.stringify(all));
-    closeSendModal();
-    const pendingDialog=document.getElementById('foxTransactionDialog');if(pendingDialog)pendingDialog.remove();
-    await foxTransactionDialog({title:'تراکنش تأیید شد',subtitle:'انتقال شما با موفقیت در Foxchain ثبت شد.',rows:[['دارایی',assetName],['مقدار',String(amount)],['گیرنده',to]],mode:'success',hash,message:'انتقال با موفقیت انجام شد.'});
-    if(typeof refreshFoxchainUI==='function')await refreshFoxchainUI();
-  } catch(e){
-    const dlg=document.getElementById('foxTransactionDialog');if(dlg)dlg.remove();
-    await foxTransactionDialog({title:'انتقال ناموفق',mode:'error',message:e.message||String(e)});
-  }
-}
-
-
-function pushFoxLocalTx(entry) {
-    try {
-        const key = 'foxchainTxLog';
-        const addr = (Foxchain.wallet && Foxchain.wallet.address) || 'unknown';
-        const all = JSON.parse(localStorage.getItem(key) || '{}');
-        const normalizedAddr=String(addr).toLowerCase();
-        if (!all[normalizedAddr]) all[normalizedAddr] = [];
-        const isPendingDuplicate = all[normalizedAddr].some(x => x.status === 'pending' &&
-          String(x.type||'') === String(entry.type||'') && String(x.nftId||x.tokenId||x.tokenId||'') === String(entry.nftId||entry.tokenId||'') &&
-          String(x.to||'').toLowerCase() === String(entry.to||'').toLowerCase() && String(x.amount??'') === String(entry.amount??''));
-        if (!isPendingDuplicate) all[normalizedAddr].unshift({ ...entry, localId: entry.localId || (Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8)), ts: Date.now() });
-        all[normalizedAddr] = all[normalizedAddr].slice(0, 500);
-        localStorage.setItem(key, JSON.stringify(all));
-    } catch (e) {}
-}
-function getFoxLocalTx() {
-    try {
-        const addr = (Foxchain.wallet && Foxchain.wallet.address) || '';
-        const all = JSON.parse(localStorage.getItem('foxchainTxLog') || '{}');
-        return all[String(addr).toLowerCase()] || all[addr] || [];
-    } catch (e) { return []; }
-}
-function openFoxNFTDetail(nft) {
-    const body=document.getElementById('txDetailContent'), modal=document.getElementById('txDetailModal'); if(!body||!modal)return;
-    const esc=v=>String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const image=nft.imageUrl||nft.image||'';
-    body.innerHTML=`${image?`<img class="detail-nft-image" src="${esc(image)}" onerror="this.style.display='none'">`:'<div class="detail-nft-image placeholder">🎨</div>'}<div class="detail-nft-name">${esc(nft.name||nft.collection||'Foxchain NFT')}</div><div class="detail-nft-collection">Foxchain · NFT</div>${[[currentLang==='en'?'Collection':'کالکشن',nft.collection],[currentLang==='en'?'Token ID':'شناسه',nft.tokenId||nft.nftId],[currentLang==='en'?'Contract':'قرارداد',nft.itemContract||nft.contract],[currentLang==='en'?'Balance':'موجودی',nft.balance??nft.amount??1],[currentLang==='en'?'Owner':'مالک',nft.owner||((Foxchain.wallet||{}).address)]].filter(x=>x[1]!==undefined&&x[1]!==null&&x[1]!=='').map(([k,v])=>`<div class="detail-row"><span class="detail-label">${esc(k)}</span><span class="detail-value white" style="word-break:break-all">${esc(v)}</span></div>`).join('')}`;
-    modal.classList.remove('closed');
-}
-
-function openFoxTokenDetail(tokenKey) {
-    const view = Foxchain.view; if (!view) return;
-    let item = null, title = '', symbol = '', bal = '', meta = '', img = '', contract = '';
-    if (tokenKey === 'FOX' || tokenKey === 'Fox') {
-        title = 'Foxchain'; symbol = 'FOX'; bal = (Number(view.fox||0)/1e8).toLocaleString(undefined,{maximumFractionDigits:8});
-        meta = currentLang==='en' ? 'Native Foxchain asset' : 'توکن بومی شبکه Foxchain'; img = 'https://raw.githubusercontent.com/Manirahbari/image/refs/heads/main/file_000000002f94824689c8ee58d4425073.png';
-    } else {
-        item = (view.memes||{})[tokenKey]; if (!item) return;
-        title = item.name || item.symbol || 'Token'; symbol = item.symbol || '';
-        bal = Number(ethers.utils.formatUnits(String(item.balance||0), Number(item.decimals ?? 8))).toLocaleString(undefined,{maximumFractionDigits:8});
-        contract = item.contract || item.tokenId || '';
-        meta = contract ? (currentLang==='en'?'Contract: ':'شناسه قرارداد: ') + contract : (currentLang==='en'?'Foxchain asset':'دارایی Foxchain'); img = item.imageUrl || '';
-    }
-    const safe = v => String(v ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const body = document.getElementById('txDetailContent');
-    const modal = document.getElementById('txDetailModal');
-    if (!body || !modal) { alert(title+'\nموجودی: '+bal+' '+symbol+'\n'+meta); return; }
-    body.innerHTML = `<div class="detail-nft-image" style="width:88px;height:88px;border-radius:50%;overflow:hidden;margin:0 auto 14px;background:var(--bg-status)">${img ? `<img src="${safe(img)}" style="width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">` : '🪙'}</div><div class="detail-nft-name">${safe(title)}</div><div class="detail-nft-collection">${safe(symbol)} · Foxchain</div><div class="detail-row"><span class="detail-label">${currentLang==='en'?'Your balance':'موجودی شما'}</span><span class="detail-value white" style="direction:ltr">${safe(bal)} ${safe(symbol)}</span></div>${contract?`<div class="detail-row"><span class="detail-label">${currentLang==='en'?'Contract / ID':'قرارداد / شناسه'}</span><span class="detail-value" style="direction:ltr;word-break:break-all">${safe(contract)}</span></div>`:''}<div class="detail-row"><span class="detail-label">${currentLang==='en'?'Network':'شبکه'}</span><span class="detail-value white">Foxchain</span></div><div class="detail-row"><span class="detail-label">${currentLang==='en'?'Asset type':'نوع دارایی'}</span><span class="detail-value white">${currentLang==='en'?(item?'Token':'Native token'):(item?'توکن':'توکن بومی')}</span></div><div class="token-actions-grid" style="margin-top:18px"><button class="token-action-btn send" onclick="currentSendToken='${safe(tokenKey==='Fox'?'FOX':tokenKey)}';closeTxDetailModal();showSendModal()">📤 ${currentLang==='en'?'Send':'ارسال'}</button><button class="token-action-btn receive" onclick="closeTxDetailModal();showQRCode()">📥 ${currentLang==='en'?'Receive':'دریافت'}</button></div>`;
-    modal.classList.remove('closed');
-}
-
-
-function renderFoxSendTokenSelector() {
-    const container = document.getElementById('sendTokenSelector');
-    if (!container) return;
-    const view = (typeof Foxchain !== 'undefined' && Foxchain.view) ? Foxchain.view : null;
-    if (!view) {
-        container.innerHTML = `<div class="empty-state" style="padding:8px;">${currentLang==='en'?'Unlock your Fox wallet first':'ابتدا والت Fox را باز کنید'}</div>`;
-        return;
-    }
-    const FOX_LOGO = 'https://raw.githubusercontent.com/Manirahbari/image/refs/heads/main/file_000000002f94824689c8ee58d4425073.png';
-    const items = [];
-    const foxBal = Number(view.fox || 0) / 1e8;
-    if (foxBal > 0) items.push({ key: 'FOX', symbol: 'Fox', balance: foxBal, image: FOX_LOGO, native: true });
-    Object.values(view.memes || {}).forEach(m => {
-        const b = Number(m.balance || 0) / 1e8;
-        if (b > 0) items.push({ key: m.tokenId, symbol: m.symbol || m.name, balance: b, image: m.imageUrl || FOX_LOGO, native: false });
-    });
-    if (!items.length) {
-        container.innerHTML = `<div class="empty-state" style="padding:8px;">${currentLang==='en'?'No tokens available yet':'هنوز توکنی ندارید'}</div>`;
-        const infoEl = document.getElementById('tokenBalanceInfo');
-        if (infoEl) infoEl.textContent = currentLang==='en' ? 'Balance: 0' : 'موجودی: 0';
-        return;
-    }
-    if (!items.find(t => t.key === currentSendToken)) currentSendToken = items[0].key;
-    let html = '';
-    for (const token of items) {
-        const isActive = token.key === currentSendToken;
-        const logo = token.image
-            ? `<img src="${token.image}" onerror="this.parentElement.textContent='🪙'" style="width:100%;height:100%;object-fit:cover;" />`
-            : '🪙';
-        html += `<div onclick="selectSendToken('${token.key}')" style="flex:1;min-width:72px;padding:10px 6px;text-align:center;background:${isActive ? 'var(--accent-bg-success)' : 'var(--bg-item)'};border:2px solid ${isActive ? 'var(--accent-success)' : 'var(--border-light)'};border-radius:14px;cursor:pointer;">
-          <div style="width:32px;height:32px;border-radius:50%;background:var(--bg-input);display:flex;align-items:center;justify-content:center;margin:0 auto 4px;overflow:hidden;">${logo}</div>
-          <div style="font-size:0.65rem;font-weight:700;color:var(--text-primary);">${token.symbol}</div>
-          <div style="font-size:0.55rem;color:var(--text-muted);">${token.balance.toLocaleString(undefined,{maximumFractionDigits:6})}</div>
-        </div>`;
-    }
-    container.innerHTML = html;
-    const selected = items.find(t => t.key === currentSendToken) || items[0];
-    const symbolEl = document.getElementById('sendTokenSymbol');
-    const infoEl = document.getElementById('tokenBalanceInfo');
-    if (symbolEl) symbolEl.textContent = selected.symbol;
-    if (infoEl) infoEl.textContent = 'موجودی: ' + selected.balance.toLocaleString(undefined,{maximumFractionDigits:8}) + ' ' + selected.symbol;
-}
-
-function renderFoxSendNFTGrid() {
-    const grid = document.getElementById('sendNFTGrid');
-    if (!grid) return;
-    const nfts = (Foxchain.view && Foxchain.view.nfts) ? Foxchain.view.nfts : [];
-    if (!nfts.length) {
-        grid.innerHTML = '<div class="empty-state">NFT روی Foxchain ندارید</div>';
-        return;
-    }
-    grid.innerHTML = nfts.map(n => {
-        const payload = JSON.stringify({ id: n.nftId, name: n.name, image: n.imageUrl, collection: n.collection, balance: 1, fox: true }).replace(/'/g, "\\'");
-        return `<div class="nft-card" onclick='state.selectedNFT=${payload};document.querySelectorAll("#sendNFTGrid .nft-card").forEach(c=>c.classList.remove("selected"));this.classList.add("selected");'>
-          <img class="nft-image" src="${n.imageUrl || ''}" onerror="this.classList.add('placeholder')"/>
-          <div class="nft-name">${n.name || n.versionId || n.nftId}</div>
-          <div class="nft-id">${n.versionId || ''}</div>
-        </div>`;
-    }).join('');
-}
-
-function renderFoxSendNFTGrid() {
-    const grid = document.getElementById('sendNFTGrid') || document.querySelector('#sendNftSection .nft-grid');
-    if (!grid || !Foxchain.view) return;
-    const nfts = Foxchain.view.nfts || [];
-    if (!nfts.length) { grid.innerHTML = '<div class="empty-state">NFT نیست</div>'; return; }
-    grid.innerHTML = nfts.map(n => `<div class="nft-card" onclick='state.selectedNFT=${JSON.stringify({id:n.nftId,name:n.name,image:n.imageUrl,collection:n.collection,balance:1,fox:true})}; document.querySelectorAll("#sendNFTGrid .nft-card").forEach(c=>c.classList.remove("active")); this.classList.add("active");'><img class="nft-image" src="${n.imageUrl||''}" onerror="this.classList.add(\'placeholder\')"/><div class="nft-name">${n.name||n.versionId}</div></div>`).join('');
-}
-
 function startSendNFT() {
-    const isFox = (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain');
-    if (isFox) { startSendFoxNFT(); return; }
     if (!state.signer) { showNotification('error', '❌', t('openWalletFirst')); return; }
     if (!state.selectedNFT) { showNotification('error', '❌', t('selectNFTFirst')); return; }
     const to = document.getElementById('nftSendTo').value.trim(); const amount = parseInt(document.getElementById('nftAmount').value) || 1;
@@ -5524,32 +4995,6 @@ function startSendNFT() {
     showConfirmModal();
 }
 
-async function startSendFoxNFT() {
-  try {
-    if(!(Foxchain.wallet&&Foxchain.privateKey)){showNotification('error','❌','والت Foxchain باز نیست');return;}
-    if(!state.selectedNFT||!state.selectedNFT.id){showNotification('error','❌',t('selectNFTFirst'));return;}
-    const to=document.getElementById('nftSendTo')?.value.trim();
-    if(!to||!to.startsWith('Fox')){showNotification('error','❌','آدرس Fox نامعتبر است');return;}
-    const from=Foxchain.wallet.address,nft=state.selectedNFT;
-    const ok=await foxTransactionDialog({title:'تأیید ارسال NFT',subtitle:'پیش از ارسال، جزئیات NFT را بررسی کنید.',rows:[['نام NFT',nft.name||nft.collection||'NFT'],['شناسه',String(nft.id)],['از',from],['به',to],['شبکه','Foxchain']]});
-    if(!ok)return;
-    const base=(Foxchain.rpc||'').replace(/\/$/,'');
-    const pending={type:'nft_send',nftId:nft.id,nftName:nft.name||nft.collection||'NFT',imageUrl:nft.image||null,to,from,amount:'1',ts:Date.now(),status:'pending'};
-    pushFoxLocalTx(pending);
-    const progress=document.createElement('div');progress.id='foxTransactionDialog';progress.className='fox-action-overlay show';progress.innerHTML=`<div class="fox-action-dialog" style="max-width:420px;width:100%;text-align:center;background:#111;border-radius:24px;padding:28px"><div style="font-size:42px">⏳</div><h2>${currentLang==='en'?'Transaction in progress':'تراکنش در حال انجام'}</h2><p style="color:#aaa">${currentLang==='en'?'Waiting for the Foxchain network…':'در انتظار پاسخ شبکه Foxchain…'}</p></div>`;document.body.appendChild(progress);
-    const r=await fetch(base+'/api/nft/transfer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nftId:nft.id,from,to,privateKey:Foxchain.privateKey})});
-    let j={};try{j=await r.json()}catch(_){}if(!r.ok)throw new Error(j.error||r.statusText||'ارسال NFT ناموفق بود');
-    const hash=j.hash||j.txHash||j.transactionHash||j.transaction?.hash||'';
-    const all=JSON.parse(localStorage.getItem('foxchainTxLog')||'{}'),key=String(from).toLowerCase();
-    const item=(all[String(key).toLowerCase()]||all[key]||[]).find(x=>String(x.nftId)===String(nft.id)&&x.status==='pending');if(item){item.status='confirmed';item.hash=hash;item.confirmedAt=Date.now();localStorage.setItem('foxchainTxLog',JSON.stringify(all));}
-    document.getElementById('foxTransactionDialog')?.remove();closeSendModal();
-    await foxTransactionDialog({title:'NFT ارسال شد',subtitle:'انتقال NFT با موفقیت ثبت شد.',rows:[['NFT',nft.name||nft.collection||'NFT'],['گیرنده',to]],mode:'success',hash});
-    if(typeof refreshFoxchainUI==='function')await refreshFoxchainUI();
-  }catch(e){document.getElementById('foxTransactionDialog')?.remove();await foxTransactionDialog({title:'ارسال NFT ناموفق',mode:'error',message:e.message||String(e)});}
-}
-
-
-
 function showConfirmModal() {
     const tx = state.pendingTx; if (!tx) return;
     const detailsEl = document.getElementById('confirmDetails'); const titleEl = document.getElementById('confirmTitleText'); const subEl = document.getElementById('confirmSubText'); const passBtn = document.getElementById('confirmPasswordBtn'); const iconEl = document.getElementById('confirmIcon');
@@ -5557,7 +5002,7 @@ function showConfirmModal() {
     else if (tx.type === 'nft') { titleEl.textContent = t('confirmTitle'); subEl.textContent = t('confirmSub'); passBtn.textContent = t('confirmPassBtn'); iconEl.textContent = '⚠️'; detailsEl.innerHTML = `<div class="detail-row"><span class="detail-label">NFT:</span><span class="detail-value white">${tx.nftName}</span></div><div class="detail-row"><span class="detail-label">${t('detailAmount')}</span><span class="detail-value green">×${tx.amount}</span></div><div class="detail-row"><span class="detail-label">${t('detailTo')}</span><span class="detail-value" title="${tx.to}">${fullAddr(tx.to)}</span></div>`; }
     else if (tx.type === 'swap') { titleEl.textContent = t('confirmSwapTitle'); subEl.textContent = t('confirmSwapSub'); passBtn.textContent = t('confirmSwapBtn'); iconEl.textContent = '🔄'; detailsEl.innerHTML = `<div class="detail-row"><span class="detail-label">💰 ${t('from')}</span><span class="detail-value red">-${formatAmount(tx.fromAmount)} ${tx.fromToken}</span></div><div class="detail-row"><span class="detail-label">📥 ${t('to')}</span><span class="detail-value green">+${formatAmount(tx.toAmount)} ${tx.toToken}</span></div>`; }
     const bioEnabled = Settings.getBiometricEnabled() && biometricAvailable; const bioBtn = document.getElementById('confirmBiometricBtn'); const passSection = document.getElementById('confirmPasswordSection');
-    if (bioEnabled) { bioBtn.style.display = 'block'; passSection.style.display = 'block'; subEl.textContent = t('confirmSubBio'); } else { bioBtn.style.display = 'none'; passSection.style.display = 'block'; }
+    if (bioEnabled) { bioBtn.style.display = 'block'; passSection.style.display = 'none'; subEl.textContent = t('confirmSubBio'); } else { bioBtn.style.display = 'none'; passSection.style.display = 'block'; }
     document.getElementById('confirmPass').value = ''; document.getElementById('confirmTxModal').classList.remove('closed');
 }
 function closeConfirmModal() { document.getElementById('confirmTxModal').classList.add('closed'); state.pendingTx = null; }
@@ -5671,10 +5116,6 @@ async function executeSendNFT(tx) {
 // SWAP
 // ═══════════════════════════════════════════════════════════════
 function showSwapModal() {
-    if (typeof Foxchain !== 'undefined' && Foxchain.mode === 'foxchain') {
-        showNotification('info', '🦊', 'سواپ روی Foxchain فعلاً فعال نیست — از ارسال استفاده کنید');
-        return;
-    }
     if (!state.signer) { showNotification('error', '❌', t('openWalletFirst')); return; }
     state.swapFromToken = 'AVAX'; state.swapToToken = 'USDT'; state.swapFromAmount = 0; state.swapToAmount = 0; state.swapAmountOutWei = null;
     document.getElementById('swapFromAmount').value = ''; document.getElementById('swapToAmount').value = '';
@@ -5960,8 +5401,6 @@ function showImportWallet() {
 function backToLogin() {
     document.getElementById('loginOptions').classList.remove('hidden'); document.getElementById('createSection').classList.add('hidden');
     document.getElementById('createVerifySection').classList.add('hidden'); document.getElementById('createPasswordSection').classList.add('hidden'); document.getElementById('importSection').classList.add('hidden'); document.getElementById('unlockSection').classList.add('hidden');
-    const cfx=document.getElementById('createFoxSection'); if(cfx) cfx.classList.add('hidden');
-    const ifx=document.getElementById('importFoxSection'); if(ifx) ifx.classList.add('hidden');
 }
 function generateSeed() {
     try {
@@ -5998,7 +5437,6 @@ async function finalizeCreateWallet() {
         const wallet = ethers.Wallet.fromMnemonic(newMnemonic); const addr = wallet.address; const enc = await encryptSecure(newMnemonic, pass);
         if (await addWalletToStorage(addr, enc, name)) {
             state.signer = wallet.connect(state.provider); state.currentPassword = pass; state.unlocked = true;
-        if (typeof foxAfterPasswordUnlock === "function") await foxAfterPasswordUnlock(pass);
             document.getElementById('loginModal').classList.add('closed'); showNotification('success', '🎉', t('walletCreated')); newMnemonic = '';
             await loadFavorites(); await refreshAll(true); await loadFullTxHistory();
         }
@@ -6038,8 +5476,8 @@ function showAddImportWallet() {
     renderImportInputs('addImportGrid');
 }
 function backToAddWalletOptions() {
-    document.getElementById('addWalletOptions').classList.remove('hidden');
-    ['addCreateSection','addVerifySection','addPasswordSection','addImportSection','addFoxCreateSection','addFoxImportSection','addFoxOwnerSection'].forEach(id=>{ const el=document.getElementById(id); if(el) el.classList.add('hidden'); });
+    document.getElementById('addWalletOptions').classList.remove('hidden'); document.getElementById('addCreateSection').classList.add('hidden');
+    document.getElementById('addVerifySection').classList.add('hidden'); document.getElementById('addPasswordSection').classList.add('hidden'); document.getElementById('addImportSection').classList.add('hidden');
 }
 function generateAddSeed() {
     try {
@@ -6163,9 +5601,7 @@ async function unlockWallet() {
         const wallet = state.wallets[state.activeWalletIndex]; if (!wallet) return;
         const seed = await decryptSecure(wallet.encryptedSeed, pass); const walletInstance = ethers.Wallet.fromMnemonic(seed);
         state.signer = walletInstance.connect(state.provider); state.unlocked = true; state.currentPassword = pass;
-        if (typeof foxAfterPasswordUnlock === "function") await foxAfterPasswordUnlock(pass);
         state.address = wallet.address; state.encryptedSeed = wallet.encryptedSeed; await tryMigrateWallet(wallet, pass);
-        if (typeof foxAfterPasswordUnlock === "function") await foxAfterPasswordUnlock(pass);
         if (Settings.getBiometricEnabled() && biometricAvailable) await BiometricAuth.saveCredentials(state.address, pass);
         document.getElementById('loginModal').classList.add('closed'); document.getElementById('unlockPass').value = '';
         status(t('walletUnlocked'), 'success'); showNotification('success', '🔓', t('walletUnlocked'));
@@ -6397,15 +5833,22 @@ async function loadFullTxHistory() {
 async function refreshAll(forceFetch = false) {
     if (!state.address) return;
     try {
-        // NFTها و موجودی‌ها در هر ورود/رفرش از شبکه خوانده می‌شوند؛ UI قبل از پاسخ شبکه
-        // نسخه قدیمی NFT را نشان نمی‌دهد. نتیجه موفق جایگزین کش IndexedDB می‌شود.
-        await Promise.all([
-            loadAllTokenBalances(true),
-            loadAllNFTs(true)
-        ]);
-        renderHeroBalance();
-    } catch (e) {
-        console.error('Refresh error:', e);
+        // ۱. اول از کش می‌خونیم که کاربر فوراً چیزی ببینه
+        await loadAllTokenBalances(false); 
+        await loadAllNFTs(false); 
+        renderHeroBalance(); 
+        
+        // ۲. بعد از ۱ ثانیه، در پس‌زمینه از شبکه چک می‌کنیم
+        if (state.provider) {
+            setTimeout(async () => {
+                console.log("Checking network for updates...");
+                await loadAllTokenBalances(true); // از شبکه می‌خونه
+                await loadAllNFTs(true);          // از شبکه می‌خونه
+                renderHeroBalance();
+            }, 1000); 
+        }
+    } catch (e) { 
+        console.error('Refresh error:', e); 
     }
 }
 function applyBalanceVisibility() {
@@ -6576,17 +6019,13 @@ function updateUI() {
     updateBioStatus();
     updateLanguageSettingUI();
     const favoritesModalTitle = document.getElementById('favoritesModalTitle'); if (favoritesModalTitle) favoritesModalTitle.textContent = t('favoritesTitle');
-    if (document.getElementById('favoritesModal') && !document.getElementById('favoritesModal').classList.contains('closed')) updateFavoritesList();
-    const favName = document.getElementById('favNameInput'); if (favName) favName.placeholder = currentLang==='en' ? 'Contact name (e.g. Exchange)' : 'نام مخاطب (مثلاً صرافی)';
-    const favAddress = document.getElementById('favAddressInput'); if (favAddress) favAddress.placeholder = currentLang==='en' ? (getFavoritesNetwork()==='foxchain'?'Foxchain wallet address':'Avalanche 0x wallet address') : (getFavoritesNetwork()==='foxchain'?'آدرس کیف پول Foxchain':'آدرس کیف پول Avalanche با 0x');
-    const favScan = document.getElementById('favScanBtn'); if (favScan) { favScan.title = currentLang==='en'?'Scan QR code':'اسکن کد QR'; favScan.setAttribute('aria-label', favScan.title); }
     const favoritesModalDesc = document.getElementById('favoritesModalDesc'); if (favoritesModalDesc) favoritesModalDesc.textContent = t('favoritesDesc');
     const addFavBtn = document.getElementById('addFavBtn'); if (addFavBtn) addFavBtn.textContent = t('addAddress');
     const favoritesCloseBtn = document.getElementById('favoritesCloseBtn'); if (favoritesCloseBtn) favoritesCloseBtn.textContent = t('close');
     const addFavTitle = document.getElementById('addFavTitle'); if (addFavTitle) addFavTitle.textContent = t('addAddressTitle');
     const addFavDesc = document.getElementById('addFavDesc'); if (addFavDesc) addFavDesc.textContent = t('addAddressDesc');
-    const favNameInput = document.getElementById('favNameInput'); if (favNameInput) favNameInput.placeholder = currentLang==='en' ? 'Contact name (e.g. Exchange)' : 'نام مخاطب (مثلاً صرافی)';
-    const favAddressInput = document.getElementById('favAddressInput'); if (favAddressInput) favAddressInput.placeholder = currentLang==='en' ? (getFavoritesNetwork()==='foxchain'?'Foxchain wallet address':'Avalanche 0x wallet address') : (getFavoritesNetwork()==='foxchain'?'آدرس کیف پول Foxchain':'آدرس کیف پول Avalanche با 0x');
+    const favNameInput = document.getElementById('favNameInput'); if (favNameInput) favNameInput.placeholder = t('name');
+    const favAddressInput = document.getElementById('favAddressInput'); if (favAddressInput) favAddressInput.placeholder = '0x...';
     const addFavSaveBtn = document.getElementById('addFavSaveBtn'); if (addFavSaveBtn) addFavSaveBtn.textContent = t('save');
     const addFavCancelBtn = document.getElementById('addFavCancelBtn'); if (addFavCancelBtn) addFavCancelBtn.textContent = t('cancel');
     const qrTitle = document.getElementById('qrTitle'); if (qrTitle) qrTitle.textContent = t('qrTitle');
@@ -6622,967 +6061,6 @@ document.addEventListener('click', function (event) {
 });
 
 // ═══════════════════════════════════════════════════════════════
-
-
-// ═══════════════════════════════════════════════════════════════
-// FOXCHAIN MODULE — separate from Avalanche wallet
-// ═══════════════════════════════════════════════════════════════
-(function(){
-  const FOX_LOGO = 'https://raw.githubusercontent.com/Manirahbari/image/refs/heads/main/file_000000002f94824689c8ee58d4425073.png';
-  const FOX_DB_KEY = 'foxchainWallets';
-  const FOX_RPC_KEY = 'foxchainRpcUrl';
-
-  window.Foxchain = {
-    mode: localStorage.getItem('foxchainMode') || 'avalanche', // avalanche | foxchain
-    rpc: localStorage.getItem(FOX_RPC_KEY) || 'https://foxchain-production.up.railway.app',
-    wallet: null, // { address, encryptedRecovery, name }
-    privateKey: null,
-    recovery: null,
-    view: null,
-  };
-
-  function sha256hex(str){
-    // use subtle if available async - for sync path use ethers utility
-    return ethers.utils.id('Foxchain|wallet|v1|' + str).slice(2); // wrong - id is keccak
-  }
-
-  // Match node derivation: Node crypto sha256("Foxchain|wallet|v1|" + recovery)
-  async function sha256Str(s){
-    const data = new TextEncoder().encode(s);
-    const buf = await crypto.subtle.digest('SHA-256', data);
-    return Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join('');
-  }
-
-  async function keyFromRecovery(recovery){
-    const privateKey = await sha256Str('Foxchain|wallet|v1|' + String(recovery).trim());
-    // address is computed on node; we ask node via derive, or compute locally same as node
-    // Local base58 is heavy; use /api/derive when rpc set, else provisional
-    return { privateKey, recovery: String(recovery).trim() };
-  }
-
-  async function api(path, body){
-    const base = (Foxchain.rpc || '').replace(/\/$/,'');
-    if(!base) throw new Error('آدرس نود Foxchain تنظیم نشده (Settings / localStorage foxchainRpcUrl)');
-    const opts = body !== undefined ? { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)} : {};
-    const r = await fetch(base + path, opts);
-    const text = await r.text();
-    let j; try { j = JSON.parse(text); } catch { throw new Error('نود Foxchain پاسخ JSON نداد'); }
-    if(!r.ok) throw new Error(j.error || r.statusText);
-    return j;
-  }
-
-  async function loadFoxWalletRecord(){
-    try {
-      const data = await walletsDB.getItem(FOX_DB_KEY);
-      if(!data) return null;
-      // only one wallet
-      return Array.isArray(data) ? data[0] : data;
-    } catch { return null; }
-  }
-
-  // Expose the read-only loader so startup can detect a Foxchain-only wallet.
-  window.loadFoxWalletRecord = loadFoxWalletRecord;
-
-  async function saveFoxWalletRecord(rec){
-    // هرگز recovery خام را روی دیسک ننویس — فقط encryptedRecovery مثل seed اوالانچ
-    const safe = {
-      address: rec.address,
-      encryptedRecovery: rec.encryptedRecovery,
-      name: rec.name || 'Fox',
-      createdAt: rec.createdAt || Date.now()
-    };
-    if(!safe.encryptedRecovery) throw new Error('encryptedRecovery لازم است');
-    await walletsDB.setItem(FOX_DB_KEY, safe);
-    Foxchain.wallet = safe;
-  }
-
-  window.setFoxchainRpc = function(url){
-    Foxchain.rpc = String(url||'').trim();
-    localStorage.setItem(FOX_RPC_KEY, Foxchain.rpc);
-    if(typeof toast==='function') toast('✅ نود Foxchain ذخیره شد');
-  };
-
-  window.toggleChainMode = async function(){
-    Foxchain.mode = Foxchain.mode === 'foxchain' ? 'avalanche' : 'foxchain';
-    localStorage.setItem('foxchainMode', Foxchain.mode);
-    applyChainModeUI();
-    if(Foxchain.mode === 'foxchain') await refreshFoxchainUI();
-    else if(typeof loadAllTokenBalances==='function') loadAllTokenBalances(true);
-  };
-
-  window.applyChainModeUI = function(){
-    const btn = document.getElementById('chainModeSwitch');
-    if(btn){
-      btn.textContent = Foxchain.mode === 'foxchain' ? 'Fox' : 'AVAX';
-      btn.style.border = Foxchain.mode === 'foxchain' ? '1px solid #e08a3c' : '';
-    }
-    // دکمه هدر حذف شده — فقط وضعیت شبکه در status
-    const mint = document.getElementById('foxMintPanel');
-    // mint visibility decided after auth check
-    if(Foxchain.mode !== 'foxchain'){
-      if(mint) mint.classList.add('hidden');
-      const lb = document.getElementById('foxMintLogoBtn'); if(lb) lb.style.display = 'none';
-    } else {
-      const lb = document.getElementById('foxMintLogoBtn'); if(lb) lb.style.display = 'inline-flex';
-    }
-    // network label
-    const net = document.querySelector('.header .network');
-    if(net) net.textContent = Foxchain.mode === 'foxchain' ? 'Foxchain' : 'Avalanche';
-  };
-
-  
-  window.showAddCreateFoxWallet = async function(){
-    try{
-      const existing = await loadFoxWalletRecord();
-      if(existing){ if(typeof toast==='function') toast(currentLang==='en'?'❌ Only one Foxchain wallet is allowed':'❌ فقط یک والت Foxchain مجاز است','error'); else alert(currentLang==='en'?'Only one Foxchain wallet is allowed':'فقط یک والت Foxchain'); return; }
-      document.getElementById('addWalletOptions').classList.add('hidden');
-      ['addCreateSection','addVerifySection','addPasswordSection','addImportSection','addFoxImportSection'].forEach(id=>{const el=document.getElementById(id); if(el) el.classList.add('hidden');});
-      const sec=document.getElementById('addFoxCreateSection'); if(sec) sec.classList.remove('hidden');
-      const B58='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
-      let rec=''; const bytes=crypto.getRandomValues(new Uint8Array(80));
-      for(let i=0;i<80;i++) rec+=B58[bytes[i]%58];
-      Foxchain._pendingRecovery = rec;
-      const disp=document.getElementById('addFoxRecoveryDisplay'); if(disp) disp.textContent=rec;
-    }catch(e){ if(typeof toast==='function') toast(e.message,'error'); else alert(e.message); }
-  };
-
-  
-  window.showAddImportFoxOwner = async function(){
-    const existing = await loadFoxWalletRecord();
-    if(existing){ alert('فقط یک والت Foxchain مجاز است. اگر مالک را می‌خواهید، ابتدا از دستگاه دیگری با مُهر وارد شوید یا دادهٔ قبلی را پاک کنید.'); return; }
-    document.getElementById('addWalletOptions').classList.add('hidden');
-    ['addCreateSection','addVerifySection','addPasswordSection','addImportSection','addFoxCreateSection','addFoxImportSection','addFoxOwnerSection'].forEach(id=>{const el=document.getElementById(id); if(el) el.classList.add('hidden');});
-    const sec=document.getElementById('addFoxOwnerSection'); if(sec) sec.classList.remove('hidden');
-  };
-
-  window.finishAddImportFoxOwner = async function(){
-    try{
-      if(!Foxchain.rpc) setFoxchainRpc('https://foxchain-production.up.railway.app');
-      const seal = (document.getElementById('addFoxOwnerSeal')?.value||'').trim();
-      if(seal.length < 8) throw new Error(currentLang==='en'?'Invalid owner seal':'مُهر معتبر نیست');
-      const pass = (typeof verifyIdentityForNewWallet==='function') ? await verifyIdentityForNewWallet() : null;
-      if(!pass) throw new Error(currentLang==='en'?'Password verification failed':'رمز تأیید نشد');
-      const name = (document.getElementById('addFoxOwnerName')?.value||(currentLang==='en'?'Fox Owner':'مالک Fox')).trim();
-      // derive owner key from seal (same as node)
-      const d = await api('/api/derive', { seal });
-      // Verify this address is chain owner
-      const info = await api('/api/info');
-      if(info.owner && info.owner !== d.address){
-        throw new Error((currentLang==='en'?'This seal does not belong to the chain owner. Current owner: ':'این مُهر مالک زنجیره نیست. owner فعلی: ')+(info.owner||'').slice(0,16));
-      }
-      // Store seal encrypted as "recovery" for owner wallet (special flag)
-      const encryptedRecovery = await encryptSecure('SEAL:'+seal, pass);
-      await saveFoxWalletRecord({ address: d.address, encryptedRecovery, name, isOwnerSeal: true, createdAt: Date.now() });
-      Foxchain.privateKey = d.privateKey;
-      Foxchain.wallet = { address: d.address, encryptedRecovery, name, isOwnerSeal: true };
-      Foxchain.mode = 'foxchain';
-      localStorage.setItem('foxchainMode','foxchain');
-      document.getElementById('addWalletModal').classList.add('closed');
-      applyChainModeUI();
-      await refreshFoxchainUI();
-      if(typeof showNotification==='function') showNotification('success','👑',currentLang==='en'?'Foxchain owner wallet activated':'والت مالک Foxchain فعال شد');
-    }catch(e){ alert(e.message||e); }
-  };
-
-
-  window.showAddImportFoxWallet = async function(){
-    const existing = await loadFoxWalletRecord();
-    if(existing){ if(typeof toast==='function') toast('❌ فقط یک والت Foxchain مجاز است','error'); return; }
-    document.getElementById('addWalletOptions').classList.add('hidden');
-    ['addCreateSection','addVerifySection','addPasswordSection','addImportSection','addFoxCreateSection'].forEach(id=>{const el=document.getElementById(id); if(el) el.classList.add('hidden');});
-    const sec=document.getElementById('addFoxImportSection'); if(sec) sec.classList.remove('hidden');
-  };
-
-  window.finishAddCreateFoxWallet = async function(){
-    try{
-      if(!Foxchain.rpc) setFoxchainRpc('https://foxchain-production.up.railway.app');
-      const recovery = Foxchain._pendingRecovery;
-      if(!recovery || recovery.length!==80) throw new Error(currentLang==='en'?'Recovery code is not ready':'عبارت بازیابی آماده نیست');
-      const pass = (typeof verifyIdentityForNewWallet==='function') ? await verifyIdentityForNewWallet() : (state.currentPassword||null);
-      if(!pass) throw new Error(currentLang==='en'?'Password verification failed':'رمز تأیید نشد');
-      const name = ((document.getElementById('addFoxWalletName')||{}).value||'Fox').trim() || 'Fox';
-      let address;
-      try {
-        const j = await api('/api/wallet/create', { recovery });
-        address = j.address;
-      } catch(e) {
-        const d0 = await api('/api/derive', { recovery });
-        address = d0.address;
-        try { await api('/api/wallet/unlock', { recovery }); } catch(_){}
-      }
-      const d = await api('/api/derive', { recovery });
-      const encryptedRecovery = await encryptSecure(recovery, pass);
-      await saveFoxWalletRecord({ address: d.address, encryptedRecovery, name, createdAt: Date.now() });
-      Foxchain.privateKey = d.privateKey;
-      Foxchain.recovery = recovery;
-      Foxchain.wallet = { address: d.address, encryptedRecovery, name };
-      Foxchain.mode = 'foxchain';
-      localStorage.setItem('foxchainMode','foxchain');
-      document.getElementById('addWalletModal').classList.add('closed');
-      if(typeof applyChainModeUI==='function') applyChainModeUI();
-      if(typeof refreshFoxchainUI==='function') await refreshFoxchainUI();
-      if(typeof showNotification==='function') showNotification('success','🦊',(currentLang==='en'?'Foxchain wallet: ':'والت Foxchain: ')+d.address.slice(0,14)+'…');
-    }catch(e){
-      if(typeof toast==='function') toast('❌ '+e.message,'error'); else alert(e.message);
-    }
-  };
-
-  window.finishAddImportFoxWallet = async function(){
-    try{
-      if(!Foxchain.rpc) setFoxchainRpc('https://foxchain-production.up.railway.app');
-      const recovery = ((document.getElementById('addImportFoxRecovery')||{}).value||'').trim();
-      if(recovery.length!==80) throw new Error(currentLang==='en'?'Recovery code must be 80 characters':'عبارت باید ۸۰ کاراکتر باشد');
-      const pass = (typeof verifyIdentityForNewWallet==='function') ? await verifyIdentityForNewWallet() : null;
-      if(!pass) throw new Error(currentLang==='en'?'Password verification failed':'رمز تأیید نشد');
-      const name = ((document.getElementById('addImportFoxName')||{}).value||'Fox').trim() || 'Fox';
-      const d = await api('/api/derive', { recovery });
-      try { await api('/api/wallet/unlock', { recovery }); }
-      catch(e) { await api('/api/wallet/create', { recovery }); }
-      const encryptedRecovery = await encryptSecure(recovery, pass);
-      await saveFoxWalletRecord({ address: d.address, encryptedRecovery, name, createdAt: Date.now() });
-      Foxchain.privateKey = d.privateKey;
-      Foxchain.recovery = recovery;
-      Foxchain.wallet = { address: d.address, encryptedRecovery, name };
-      Foxchain.mode = 'foxchain';
-      localStorage.setItem('foxchainMode','foxchain');
-      document.getElementById('addWalletModal').classList.add('closed');
-      applyChainModeUI();
-      await refreshFoxchainUI();
-      if(typeof showNotification==='function') showNotification('success','🦊',currentLang==='en'?'Foxchain wallet imported':'والت Foxchain وارد شد');
-    }catch(e){
-      if(typeof toast==='function') toast('❌ '+e.message,'error'); else alert(e.message);
-    }
-  };
-
-
-  window.showCreateFoxWallet = async function(){
-    const existing = await loadFoxWalletRecord();
-    if(existing){
-      if(typeof toast==='function') toast('❌ فقط یک والت Foxchain مجاز است', 'error');
-      else alert('فقط یک والت Foxchain مجاز است');
-      return;
-    }
-    document.getElementById('loginOptions').classList.add('hidden');
-    ['createSection','createVerifySection','createPasswordSection','importSection','unlockSection','importFoxSection'].forEach(id=>{
-      const el=document.getElementById(id); if(el) el.classList.add('hidden');
-    });
-    const sec = document.getElementById('createFoxSection');
-    sec.classList.remove('hidden');
-    // generate 80-char recovery like node (base58 alphabet)
-    const B58='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
-    let rec='';
-    const bytes = crypto.getRandomValues(new Uint8Array(80));
-    for(let i=0;i<80;i++) rec += B58[bytes[i]%58];
-    Foxchain._pendingRecovery = rec;
-    document.getElementById('foxRecoveryDisplay').textContent = rec;
-  };
-
-  window.showImportFoxWallet = async function(){
-    const existing = await loadFoxWalletRecord();
-    if(existing){
-      if(typeof toast==='function') toast('❌ فقط یک والت Foxchain مجاز است', 'error');
-      return;
-    }
-    document.getElementById('loginOptions').classList.add('hidden');
-    ['createSection','createVerifySection','createPasswordSection','importSection','unlockSection','createFoxSection'].forEach(id=>{
-      const el=document.getElementById(id); if(el) el.classList.add('hidden');
-    });
-    document.getElementById('importFoxSection').classList.remove('hidden');
-  };
-
-  window.finishCreateFoxWallet = async function(){
-    try{
-      const pass = document.getElementById('createFoxPass').value;
-      const pass2 = document.getElementById('createFoxPass2').value;
-      const name = (document.getElementById('createFoxWalletName').value||'Fox').trim();
-      if(!pass || pass.length<6) throw new Error(currentLang==='en'?'Password must be at least 6 characters':'رمز حداقل ۶ کاراکتر');
-      if(pass!==pass2) throw new Error(currentLang==='en'?'Passwords do not match':'رمزها یکسان نیستند');
-      const recovery = Foxchain._pendingRecovery;
-      if(!recovery || recovery.length!==80) throw new Error(currentLang==='en'?'Recovery code is not ready':'عبارت بازیابی آماده نیست');
-
-      // register on node if rpc available
-      let address = null;
-      if(Foxchain.rpc){
-        try {
-          const j = await api('/api/wallet/create', { recovery });
-          address = j.address;
-        } catch(e){
-          // if already registered, derive
-          const d = await api('/api/derive', { recovery });
-          address = d.address;
-          try { await api('/api/wallet/unlock', { recovery }); } catch(_){}
-        }
-      } else {
-        // offline: still store; address resolved later
-        const d = await keyFromRecovery(recovery);
-        address = 'PENDING_'+d.privateKey.slice(0,16);
-      }
-
-      const encryptedRecovery = await encryptSecure(recovery, pass);
-      await saveFoxWalletRecord({ address, encryptedRecovery, name, createdAt: Date.now() });
-      Foxchain.privateKey = (await keyFromRecovery(recovery)).privateKey;
-      Foxchain.recovery = recovery;
-      if(Foxchain.rpc){
-        const d = await api('/api/derive', { recovery });
-        Foxchain.privateKey = d.privateKey;
-        address = d.address;
-        await saveFoxWalletRecord({ address, encryptedRecovery, name, createdAt: Date.now() });
-      }
-
-      // also set as password session like avalanche
-      if(typeof state!=='undefined'){
-        state.currentPassword = pass;
-        state.unlocked = true;
-      }
-      Foxchain.mode = 'foxchain';
-      localStorage.setItem('foxchainMode','foxchain');
-      document.getElementById('loginModal').classList.add('closed');
-      applyChainModeUI();
-      await refreshFoxchainUI();
-      if(typeof showNotification==='function') showNotification('success','🦊',currentLang==='en'?'Foxchain wallet saved':'والت Foxchain ذخیره شد');
-    }catch(e){
-      if(typeof toast==='function') toast('❌ '+e.message,'error'); else alert(e.message);
-    }
-  };
-
-  window.finishImportFoxWallet = async function(){
-    try{
-      const recovery = (document.getElementById('importFoxRecovery').value||'').trim();
-      const pass = document.getElementById('importFoxPass').value;
-      const pass2 = document.getElementById('importFoxPass2').value;
-      const name = (document.getElementById('importFoxWalletName').value||'Fox').trim();
-      if(recovery.length!==80) throw new Error(currentLang==='en'?'Recovery code must be 80 characters':'عبارت باید ۸۰ کاراکتر باشد');
-      if(!pass || pass.length<6) throw new Error(currentLang==='en'?'Password must be at least 6 characters':'رمز حداقل ۶ کاراکتر');
-      if(pass!==pass2) throw new Error(currentLang==='en'?'Passwords do not match':'رمزها یکسان نیستند');
-      if(!Foxchain.rpc) throw new Error(currentLang==='en'?'Configure the Foxchain node URL first':'ابتدا آدرس نود Foxchain را تنظیم کنید');
-      const d = await api('/api/derive', { recovery });
-      await api('/api/wallet/unlock', { recovery });
-      const encryptedRecovery = await encryptSecure(recovery, pass);
-      await saveFoxWalletRecord({ address: d.address, encryptedRecovery, name, createdAt: Date.now() });
-      Foxchain.privateKey = d.privateKey;
-      Foxchain.recovery = recovery;
-      if(typeof state!=='undefined'){ state.currentPassword = pass; state.unlocked = true; }
-      Foxchain.mode = 'foxchain';
-      localStorage.setItem('foxchainMode','foxchain');
-      document.getElementById('loginModal').classList.add('closed');
-      applyChainModeUI();
-      await refreshFoxchainUI();
-    }catch(e){
-      if(typeof toast==='function') toast('❌ '+e.message,'error'); else alert(e.message);
-    }
-  };
-
-  window.unlockFoxchainWithPassword = async function(password){
-    const rec = await loadFoxWalletRecord();
-    if(!rec || !rec.encryptedRecovery) return false;
-    try{
-      // مثل Avalanche: فقط با رمز، عبارت از حافظهٔ رمزنگاری‌شده باز می‌شود — کاربر دوباره واردش نمی‌کند
-      const recoveryRaw = await decryptSecure(rec.encryptedRecovery, password);
-      if (String(rec.encryptedRecovery).startsWith('v2:')) {
-        const upgraded = await encryptSecure(recoveryRaw, password);
-        await saveFoxWalletRecord({ ...rec, encryptedRecovery: upgraded });
-        rec.encryptedRecovery = upgraded;
-      }
-      let d;
-      if(String(recoveryRaw).startsWith('SEAL:')){
-        const seal = String(recoveryRaw).slice(5);
-        d = await api('/api/derive', { seal });
-        Foxchain.privateKey = d.privateKey;
-        const stored = { address: d.address, encryptedRecovery: rec.encryptedRecovery, name: rec.name || 'مالک Fox', isOwnerSeal: true, createdAt: rec.createdAt || Date.now() };
-        Foxchain.wallet = stored;
-        Foxchain._sessionRecovery = null;
-        Foxchain._sessionSeal = seal;
-        return true;
-      }
-      const recovery = recoveryRaw;
-      if(!recovery || String(recovery).length !== 80) throw new Error('دادهٔ بازیابی نامعتبر');
-      if(Foxchain.rpc){
-        d = await api('/api/derive', { recovery });
-        Foxchain.privateKey = d.privateKey;
-        // روی دیسک فقط encryptedRecovery می‌ماند — recovery خام ذخیره نمی‌شود
-        const stored = { address: d.address, encryptedRecovery: rec.encryptedRecovery, name: rec.name || 'Fox', createdAt: rec.createdAt || Date.now() };
-        Foxchain.wallet = stored;
-        if(rec.address !== d.address) await saveFoxWalletRecord(stored);
-      } else {
-        const d = await keyFromRecovery(recovery);
-        Foxchain.privateKey = d.privateKey;
-        Foxchain.wallet = { address: rec.address, encryptedRecovery: rec.encryptedRecovery, name: rec.name || 'Fox', createdAt: rec.createdAt };
-      }
-      // ورود تازه باید یک بار NFTها را دوباره از بلاکچین تطبیق دهد.
-      Foxchain._nftSyncedForAddress = null;
-      // فقط در RAM هنگام باز بودن نشست — روی دیسک نمی‌رود
-      Foxchain._sessionRecovery = recovery;
-      return true;
-    }catch(e){
-      console.warn('Fox unlock failed', e);
-      Foxchain.privateKey = null;
-      Foxchain._sessionRecovery = null;
-      return false;
-    }
-  };
-
-  window.lockFoxchainSession = function(){
-    Foxchain.privateKey = null;
-    Foxchain._sessionRecovery = null;
-    Foxchain.recovery = null;
-    Foxchain._nftSyncedForAddress = null;
-  };
-
-  
-  window.onFoxMintLogoClick = async function(){
-    if(Foxchain.mode !== 'foxchain'){
-      // اگر در اوالانچ هستیم، فقط اگر والت fox داریم سوییچ پیشنهاد
-      const rec = await loadFoxWalletRecord();
-      if(!rec){ if(typeof showNotification==='function') showNotification('info','🦊',currentLang==='en'?'Create a Foxchain wallet first':'ابتدا والت Foxchain بسازید'); return; }
-      await switchToFoxchainWallet();
-    }
-    if(!Foxchain.view){ try{ await refreshFoxchainUI(); }catch(e){} }
-    const view = Foxchain.view || {};
-    const auth = view.isOwner || (view.mintAuth && (view.mintAuth.meme || view.mintAuth.nft));
-    if(!auth){
-      if(typeof showNotification==='function') showNotification('info','🔒',currentLang==='en'?'Minting is not enabled for this wallet':'مجوز مینت برای این والت فعال نیست');
-      return;
-    }
-    openFoxMintHub();
-  };
-
-  window.openFoxImportContract = async function(){
-    try{
-      const c = await foxAskContractAddress();
-      if(!c) return;
-      const data = await api('/api/contract/' + encodeURIComponent(c.trim()));
-      if(data.kind==='meme'){
-        alert('توکن: '+(data.name||'')+' / '+(data.symbol||'')+'\ncontract: '+(data.contract||'')+'\nساپلای: '+(data.supply||''));
-        // اگر موجودی داری در refresh می‌آید؛ برای watch list
-        Foxchain.watched = Foxchain.watched || [];
-        if(!Foxchain.watched.find(x=>x.contract===data.contract)){
-          Foxchain.watched.push({kind:'meme', contract:data.contract, tokenId:data.tokenId, name:data.name, symbol:data.symbol, imageUrl:data.imageUrl});
-          localStorage.setItem('foxchainWatched', JSON.stringify(Foxchain.watched));
-        }
-        await refreshFoxchainUI();
-      } else if(data.kind==='nft'){
-        alert('کالکشن NFT: '+(data.items&&data.items[0]&&data.items[0].collection)+'\nتعداد آیتم: '+(data.items||[]).length);
-        Foxchain.watched = Foxchain.watched || [];
-        Foxchain.watched.push({kind:'nft', contract:c.trim()});
-        localStorage.setItem('foxchainWatched', JSON.stringify(Foxchain.watched));
-        await refreshFoxchainUI();
-      }
-    }catch(e){ alert(e.message||e); }
-  };
-
-  window.showFoxRecovery = async function(){
-    try{
-      const rec = await loadFoxWalletRecord();
-      if(!rec) return;
-      const pass = state.currentPassword || (typeof verifyIdentityForNewWallet==='function' ? await verifyIdentityForNewWallet() : prompt('رمز والت:'));
-      if(!pass) return;
-      const recovery = await decryptSecure(rec.encryptedRecovery, pass);
-      const old = document.getElementById('foxRecoveryDialog'); if(old) old.remove();
-      const dlg = document.createElement('dialog');
-      dlg.id = 'foxRecoveryDialog'; dlg.className = 'fox-recovery-dialog';
-      const words = String(recovery).trim().split(/\s+/).filter(Boolean);
-      dlg.innerHTML = `<div class="fox-recovery-head"><div class="fox-recovery-mark">🔐</div><div><h2>کد بازیابی Foxchain</h2><p>این کد را محرمانه نگه دارید.</p></div><button class="fox-recovery-close" type="button" aria-label="بستن">×</button></div>
-        <div class="fox-recovery-warning">هرکس به این کد دسترسی داشته باشد می‌تواند به والت شما دسترسی پیدا کند. آن را برای هیچ‌کس ارسال نکنید.</div>
-        <div class="fox-recovery-words">${words.map((w,i)=>`<div class="fox-recovery-word"><small>${i+1}</small><b>${escapeHTML(w)}</b></div>`).join('')}</div>
-        <button class="btn btn-success btn-full fox-recovery-copy" type="button">📋 کپی کد بازیابی</button>`;
-      dlg.querySelector('.fox-recovery-close').onclick = () => dlg.close();
-      dlg.querySelector('.fox-recovery-copy').onclick = async () => {
-        try { await navigator.clipboard.writeText(String(recovery)); showNotification('success','✅','کد بازیابی کپی شد'); }
-        catch(e) { showNotification('error','❌','کپی انجام نشد'); }
-      };
-      dlg.addEventListener('close',()=>dlg.remove());
-      document.body.appendChild(dlg);
-      try { dlg.showModal(); } catch(e) { dlg.setAttribute('open',''); }
-    }catch(e){ alert('نمایش کد بازیابی ناموفق بود: '+(e.message||e)); }
-  };
-
-  window.renameFoxWallet = async function(){
-    try{
-      const rec = await loadFoxWalletRecord();
-      if(!rec) return;
-      const name = prompt('نام جدید والت Foxchain:', rec.name||'Fox');
-      if(!name) return;
-      rec.name = name.trim();
-      await saveFoxWalletRecord(rec);
-      if(typeof renderWalletListModal==='function') renderWalletListModal();
-      if(typeof showNotification==='function') showNotification('success','✅','نام والت Fox تغییر کرد');
-    }catch(e){ alert(e.message||e); }
-  };
-
-  function foxGroupNumber(value){
-    const s=String(value??'—'); if(s==='—'||s==='') return s;
-    const parts=s.split('.'); parts[0]=parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-    return parts.join('.');
-  }
-  function foxFormatExactAmount(value, decimals){
-    try {
-      const fixed=ethers.utils.formatUnits(String(value), decimals).replace(/(\.\d*?[1-9])0+$|\.0+$/, '$1');
-      return foxGroupNumber(fixed||'0');
-    } catch(_){ return foxGroupNumber(value); }
-  }
-  function formatFoxchainHistoryAmount(tx, isNative, meme, isNft){
-    // NFTs display their item quantity; fungible Foxchain transfers use 8 base-unit decimals.
-    if(isNft) return foxGroupNumber(String(tx.quantity ?? tx.amount ?? tx.value ?? '1'));
-    const explicit = tx.amountFormatted ?? tx.formattedAmount ?? tx.displayAmount;
-    const amountValue = tx.amount ?? tx.quantity ?? tx.value;
-    const rawCandidate = tx.rawAmount ?? tx.amountRaw ?? tx.valueRaw ?? (tx.amountIsRaw === true ? amountValue : null);
-    const candidate = rawCandidate !== null && rawCandidate !== undefined ? rawCandidate : amountValue;
-    if(candidate === null || candidate === undefined || candidate === '') return '—';
-    const compact = String(candidate).trim().replace(/[\s,٬]/g,'');
-    // Do not re-scale an already human-formatted decimal. Integer base-unit values
-    // are converted exactly once for display only; the original transaction stays intact.
-    if(/^-?\d+$/.test(compact)) {
-      try {
-        const n = BigInt(compact);
-        const divisor = 100000000n;
-        const negative = n < 0n;
-        const abs = negative ? -n : n;
-        const whole = abs / divisor;
-        const remainder = abs % divisor;
-        let result = whole.toString();
-        if(remainder) result += '.' + remainder.toString().padStart(8,'0').replace(/0+$/,'');
-        return foxGroupNumber((negative ? '-' : '') + result);
-      } catch(_) {}
-    }
-    // If an explicit display field is already decimal/human-readable, trust it.
-    return foxGroupNumber(explicit !== undefined && explicit !== null && explicit !== '' ? explicit : candidate);
-  }
-  function foxMintHistoryKey(address){ return 'foxchainMintHistory:' + String(address||'').toLowerCase(); }
-  function foxSaveMintHistory(address, record){
-    try {
-      const key=foxMintHistoryKey(address), list=JSON.parse(localStorage.getItem(key)||'[]');
-      const hash=String(record.hash||record.txHash||record.transactionHash||'');
-      const id=String(record.contract||record.tokenId||record.nftId||record.id||record.name||'')+'|'+hash;
-      if(!list.some(x=>(String(x.contract||x.tokenId||x.nftId||x.id||x.name||'')+'|'+String(x.hash||x.txHash||x.transactionHash||''))===id)) list.unshift({...record,walletAddress:String(address).toLowerCase(),timestamp:record.timestamp||Date.now(),__mint:true});
-      localStorage.setItem(key,JSON.stringify(list.slice(0,200)));
-    } catch(e){ console.warn('Could not save wallet mint history',e); }
-  }
-
-  window.refreshFoxchainUI = async function(){
-    applyChainModeUI();
-    if(Foxchain.mode !== 'foxchain') return;
-    const rec = Foxchain.wallet || await loadFoxWalletRecord();
-    if(!rec){ if(typeof status==='function') status(currentLang==='en'?'Foxchain wallet has not been created':'والت Foxchain ساخته نشده','info'); return; }
-    try{
-      if(!Foxchain.rpc) setFoxchainRpc('https://foxchain-production.up.railway.app');
-      if(!Foxchain.privateKey && state.currentPassword) await unlockFoxchainWithPassword(state.currentPassword);
-      const addr = (Foxchain.wallet||rec).address;
-      const nftCacheKey = 'foxchainNFTCache:' + String(addr).toLowerCase();
-      const nftListBeforeSync = document.getElementById('nftList');
-      let cachedNfts = [];
-      try { const cached = await nftImageDB.getItem(nftCacheKey); cachedNfts = Array.isArray(cached) ? cached : []; } catch(_) {}
-      // Cache-first: paint the last known NFTs immediately on every wallet open/tab visit.
-      let view = { ...(Foxchain.view || {}), address: addr, nfts: cachedNfts, fox: Foxchain.view?.fox ?? 0, memes: Foxchain.view?.memes || {} };
-      Foxchain.view = view;
-      const paintCachedNfts = () => {
-        if (!nftListBeforeSync) return;
-        nftListBeforeSync.innerHTML = cachedNfts.length ? cachedNfts.map(n=>`
-          <div class="nft-card" onclick='openFoxNFTDetail(${JSON.stringify(n).replace(/</g,"\u003c").replace(/'/g,"\u0027")})'>
-            <img class="nft-image" src="${n.imageUrl||n.image||''}" onerror="this.classList.add('placeholder')"/>
-            <div class="nft-name">${escapeHTML(n.name||n.versionId||n.nftId||'NFT')}</div>
-          </div>`).join('') : `<div class="empty-state" style="grid-column:1/-1">${currentLang==='en'?'No cached NFTs yet':'در انتظار همگام‌سازی NFT'}</div>`;
-      };
-      paintCachedNfts();
-      // Always revalidate against the blockchain in the background, including same-session visits.
-      let chainSyncSucceeded = false;
-      try {
-        const freshView = await api('/api/wallet/' + encodeURIComponent(addr));
-        // Missing `nfts` in an API response is not proof that the wallet owns zero NFTs.
-        if (Array.isArray(freshView && freshView.nfts)) {
-          const nftMap = new Map();
-          for (const nft of freshView.nfts) {
-            if (!nft || typeof nft !== 'object') continue;
-            const contract = String(nft.contract || nft.contractAddress || nft.itemContract || '').toLowerCase();
-            const tokenId = String(nft.tokenId ?? nft.nftId ?? nft.versionId ?? nft.id ?? '');
-            const key = `${contract}:${tokenId}`;
-            if (tokenId && !nftMap.has(key)) nftMap.set(key, nft);
-          }
-          const freshNfts = Array.from(nftMap.values());
-          await nftImageDB.setItem(nftCacheKey, freshNfts);
-          cachedNfts = freshNfts;
-          // Update the visible NFT panel immediately when the chain result differs.
-          if (nftListBeforeSync) paintCachedNfts();
-        }
-        view = { ...freshView, nfts: cachedNfts };
-        chainSyncSucceeded = true;
-        Foxchain._nftSyncedForAddress = String(addr).toLowerCase();
-      } catch (syncError) {
-        if (typeof status === 'function') status(currentLang === 'en' ? 'Foxchain is offline; showing saved NFT data' : 'اتصال Foxchain برقرار نیست؛ NFTهای ذخیره‌شده نمایش داده می‌شوند', 'info');
-      }
-      Foxchain.view = view;
-      try{ Foxchain.watched = JSON.parse(localStorage.getItem('foxchainWatched')||'[]'); }catch(_){ Foxchain.watched=[]; }
-      const foxBal = Number(view.fox||0)/1e8;
-      const FOX_LOGO = 'https://raw.githubusercontent.com/Manirahbari/image/refs/heads/main/file_000000002f94824689c8ee58d4425073.png';
-
-      // show mint logo in header only in fox mode when authorized or always show for access check
-      const logoBtn = document.getElementById('foxMintLogoBtn');
-      if(logoBtn){ logoBtn.style.display = 'inline-flex'; }
-
-      const hero = document.querySelector('.hero-balance');
-      if(hero){ hero.textContent = foxBal.toLocaleString('en-US',{maximumFractionDigits:8})+' Fox'; hero.classList.remove('hidden-balance'); }
-      const heroChange = document.querySelector('.hero-change');
-      if(heroChange){ heroChange.textContent = 'Foxchain Network'; heroChange.classList.add('up'); heroChange.classList.remove('down'); }
-      const heroLabel = document.querySelector('.hero-label');
-      if(heroLabel) heroLabel.textContent = currentLang==='en' ? 'Foxchain Balance' : 'موجودی Foxchain';
-
-      // tokens with logos + contract
-      const list = document.querySelector('.token-list') || document.getElementById('tokenList');
-      if(list){
-        let h = '';
-        h += `<div class="token-card" onclick="openFoxTokenDetail('FOX')"><div class="token-logo"><img src="${FOX_LOGO}" onerror="this.parentElement.textContent='🦊'"/></div>
-          <div class="token-info"><div class="token-name">Fox</div></div>
-          <div class="token-right"><div class="token-balance">${foxBal.toLocaleString(undefined,{maximumFractionDigits:8})}</div>
-          <div class="token-value" style="font-size:0.6rem;direction:ltr">${addr.slice(0,12)}…</div></div></div>`;
-        const memes = Object.values(view.memes||{});
-        memes.forEach(m=>{
-          const b = Number(ethers.utils.formatUnits(String(m.balance||0), Number(m.decimals ?? 8)));
-          const img = m.imageUrl || FOX_LOGO;
-          const ctr = m.contract || m.tokenId || '';
-          h += `<div class="token-card" onclick="openFoxTokenDetail('${m.tokenId}')">
-            <div class="token-logo"><img src="${img}" onerror="this.parentElement.textContent='🪙'"/></div>
-            <div class="token-info"><div class="token-name">${escapeHTML(m.name||m.symbol||'Token')}</div></div>
-            <div class="token-right"><div class="token-balance">${b.toLocaleString(undefined,{maximumFractionDigits:8})}</div></div></div>`;
-        });
-        // فقط توکن‌هایی که موجودی واقعی دارند (از بلاکچین)
-        list.innerHTML = h;
-      }
-
-      // NFTs only fox — never avax
-      const nftList = document.getElementById('nftList');
-      if(nftList){
-        const nfts = view.nfts||[];
-        nftList.innerHTML = nfts.length ? nfts.map(n=>`
-          <div class="nft-card" onclick='openFoxNFTDetail(${JSON.stringify(n).replace(/</g,"\u003c").replace(/'/g,"\u0027")})'>
-            <img class="nft-image" src="${n.imageUrl||''}" onerror="this.classList.add('placeholder')"/>
-            <div class="nft-name">${escapeHTML(n.name||n.versionId||'NFT')}</div>
-          </div>`).join('') : `<div class="empty-state">${currentLang==='en'?'No NFTs on Foxchain':'NFTی روی Foxchain نیست'}</div>`;
-      }
-
-      // History is scoped strictly to the currently selected Foxchain wallet.
-      const txContainers = [
-        document.getElementById('txHistory'),
-        document.querySelector('#tabContentHistory .tx-list'),
-        document.getElementById('txList'),
-        document.getElementById('historyList'),
-        document.getElementById('homeTxList')
-      ].filter((el, i, arr) => el && arr.indexOf(el) === i);
-      const mine = String(addr || '').toLowerCase();
-      const belongsToWallet = tx => {
-        const from = String(tx.from || tx.sender || tx.minter || tx.creator || '').toLowerCase();
-        const to = String(tx.to || tx.recipient || tx.owner || '').toLowerCase();
-        const wallet = String(tx.walletAddress || tx.address || tx.account || '').toLowerCase();
-        return from === mine || to === mine || wallet === mine;
-      };
-      const localTx = (typeof getFoxLocalTx === 'function' ? getFoxLocalTx() : []).filter(belongsToWallet);
-      let chainItems = [];
-      try {
-        const blocks = await api('/api/blocks');
-        chainItems = (blocks.blocks || []).filter(b => belongsToWallet(b) || (Array.isArray(b.transactions) && b.transactions.some(belongsToWallet)));
-        chainItems = chainItems.flatMap(b => Array.isArray(b.transactions) ? b.transactions.filter(belongsToWallet) : [b]).filter(belongsToWallet);
-      } catch(e) {}
-      let walletMints=[]; try { walletMints=JSON.parse(localStorage.getItem(foxMintHistoryKey(addr))||'[]'); } catch(_) {}
-      const history = [...localTx.map(tx=>({...tx,__local:true,__sourceRank:1})), ...chainItems.map(tx=>({...tx,__local:false,__sourceRank:3})), ...walletMints.map(tx=>({...tx,__sourceRank:2}))];
-      const byTransaction = new Map();
-      for (const tx of history) {
-        if (!tx.__mint && !belongsToWallet(tx)) continue;
-        const hash = String(tx.hash || tx.txHash || tx.transactionHash || tx.transaction_hash || '');
-        // A transaction hash represents one on-chain transaction: never show it repeatedly.
-        const key = hash ? hash.toLowerCase() : [tx.type,tx.ts,tx.timestamp,tx.from,tx.to,tx.amount,tx.nftId].join('|');
-        const previous = byTransaction.get(key);
-        if (!previous || (tx.__sourceRank||0) > (previous.__sourceRank||0)) byTransaction.set(key, tx);
-      }
-      let uniqueHistory = Array.from(byTransaction.values()).sort((a,b) => {
-        const t = x => { let n=Number(x.timestamp||x.ts||x.createdAt||x.time||0); return n<1e12?n*1000:n; };
-        return t(b)-t(a);
-      });
-      // Foxchain indexers may expose the same transfer twice: once in base units
-      // and once as a pre-scaled amount. Collapse ONLY a tightly matching pair
-      // (same sender, recipient, asset and near-identical time, exact 10^8 ratio).
-      // Keep the original base-unit record and scale its amount only for display.
-      const txTimeMs = x => { let n=Number(x.timestamp||x.ts||x.createdAt||x.time||0); if(!n && x.date) n=Date.parse(x.date)||0; return n && n<1e12?n*1000:n; };
-      const txParty = (x, keys) => String(keys.map(k=>x[k]).find(v=>v!=null&&v!=='')||'').trim().toLowerCase();
-      const txAssetKey = x => txParty(x,['contractAddress','contract','tokenAddress','nftContract','collectionAddress','tokenId','token','symbol','tokenSymbol','assetName','tokenName','name']);
-      const txIntegerAmount = x => {
-        const v=x.rawAmount??x.amountRaw??x.valueRaw??x.amount??x.quantity??x.value;
-        const z=String(v??'').trim().replace(/[\s,٬]/g,'');
-        if(!/^\d+$/.test(z)) return null;
-        try{return BigInt(z);}catch(_){return null;}
-      };
-      const collapsed = [];
-      for (const tx of uniqueHistory) {
-        const from=txParty(tx,['from','sender','minter','creator']);
-        const to=txParty(tx,['to','recipient','owner']);
-        const asset=txAssetKey(tx);
-        const amount=txIntegerAmount(tx);
-        const time=txTimeMs(tx);
-        let duplicateIndex=-1;
-        if(from&&to&&asset&&amount!==null&&time){
-          duplicateIndex=collapsed.findIndex(prev=>{
-            const pf=txParty(prev,['from','sender','minter','creator']);
-            const pt=txParty(prev,['to','recipient','owner']);
-            const pa=txAssetKey(prev), pm=txIntegerAmount(prev), ptime=txTimeMs(prev);
-            if(pf!==from||pt!==to||pa!==asset||pm===null||!ptime||Math.abs(ptime-time)>120000) return false;
-            return (amount===pm*100000000n)||(pm===amount*100000000n);
-          });
-        }
-        if(duplicateIndex<0){collapsed.push(tx);continue;}
-        const prev=collapsed[duplicateIndex], prevAmount=txIntegerAmount(prev);
-        // Prefer the raw/base-unit copy, so exactly one original transaction is rendered.
-        if(amount>prevAmount) collapsed[duplicateIndex]=tx;
-      }
-      uniqueHistory = collapsed.sort((a,b)=>txTimeMs(b)-txTimeMs(a));
-      // Resolve official asset names/images from Foxchain index + on-chain metadata.
-      const contractMetaCache = new Map();
-      const foxMetadataUrl = value => {
-        let u=String(value||'').trim(); if(!u) return '';
-        if(u.startsWith('ipfs://')) return 'https://ipfs.io/ipfs/'+u.slice(7).replace(/^ipfs\//,'');
-        if(u.startsWith('ar://')) return 'https://arweave.net/'+u.slice(5);
-        if(/^Qm[1-9A-HJ-NP-Za-km-z]{40,}$/.test(u)) return 'https://ipfs.io/ipfs/'+u;
-        return u;
-      };
-      const readFoxMetadata = async uri => {
-        const url=foxMetadataUrl(uri); if(!url || !/^https?:\/\//i.test(url)) return null;
-        try { const response=await fetch(url,{cache:'force-cache'}); if(!response.ok) return null; return await response.json(); } catch(_){ return null; }
-      };
-      for (const tx of uniqueHistory) {
-        const contract = tx.contractAddress || tx.contract || tx.tokenAddress || tx.nftContract || tx.collectionAddress || (/^meme_/i.test(String(tx.token||tx.tokenId||'')) ? (tx.token||tx.tokenId) : '');
-        let meta={};
-        try {
-          if(contract){
-            meta=contractMetaCache.get(String(contract).toLowerCase());
-            if(!meta){ try { meta=await api('/api/contract/'+encodeURIComponent(contract)); } catch(_){ meta={}; } }
-            meta=meta||{}; meta=meta.token||meta.metadata||meta.data||meta;
-            if(typeof ethers!=='undefined' && Foxchain.rpc && /^0x[0-9a-f]{40}$/i.test(String(contract))){
-              try {
-                const provider=new ethers.providers.JsonRpcProvider(Foxchain.rpc);
-                const erc20=new ethers.Contract(contract,['function name() view returns (string)','function symbol() view returns (string)','function decimals() view returns (uint8)'],provider);
-                const vals=await Promise.allSettled([erc20.name(),erc20.symbol(),erc20.decimals()]);
-                if(!meta.name&&vals[0].status==='fulfilled')meta.name=vals[0].value;
-                if(!meta.symbol&&vals[1].status==='fulfilled')meta.symbol=vals[1].value;
-                if(meta.decimals==null&&vals[2].status==='fulfilled')meta.decimals=Number(vals[2].value);
-              }catch(_){}
-            }
-            contractMetaCache.set(String(contract).toLowerCase(),meta);
-          }
-          const tokenId=String(tx.tokenId??tx.nftId??tx.id??'');
-          const items=Array.isArray(meta.items)?meta.items:[];
-          let nft=items.find(x=>String(x.tokenId??x.nftId??x.id??'')===tokenId)||items[0]||null;
-          // If an NFT index entry has only its ID, resolve ERC-721/1155 URI on-chain.
-          if(!nft && contract && tokenId && typeof ethers!=='undefined' && Foxchain.rpc && /^0x[0-9a-f]{40}$/i.test(String(contract))){
-            try{
-              const provider=new ethers.providers.JsonRpcProvider(Foxchain.rpc);
-              const erc721=new ethers.Contract(contract,['function tokenURI(uint256) view returns (string)','function uri(uint256) view returns (string)'],provider);
-              let uri='';
-              try{uri=await erc721.tokenURI(tokenId);}catch(_){try{uri=await erc721.uri(tokenId);}catch(__){}}
-              if(uri){ uri=uri.replace(/\{id\}/g,BigInt(tokenId).toString(16).padStart(64,'0')); nft=await readFoxMetadata(uri); }
-            }catch(_){}
-          }
-          if(nft && typeof nft==='object' && !nft.image && nft.image_url)nft.image=nft.image_url;
-          const badIdName=v=>!v||/^meme_[a-z0-9_-]+$/i.test(String(v))||/^0x[0-9a-f]{40}$/i.test(String(v))||/^fox[a-z0-9]{20,}$/i.test(String(v));
-          const nameCandidates=[tx.assetName,tx.tokenName,tx.nftName,tx.name,nft&&(nft.name||nft.title),meta.name,meta.collectionName,meta.collection,meta.symbol];
-          tx.__resolvedAssetName=nameCandidates.find(v=>!badIdName(v))||'';
-          const imageCandidates=[tx.imageUrl,tx.image,tx.tokenImage,tx.logo,nft&&(nft.imageUrl||nft.image||nft.imageURI||nft.image_url),meta.imageUrl,meta.image,meta.logo];
-          tx.__resolvedImage=foxMetadataUrl(imageCandidates.find(v=>typeof v==='string'&&v.trim())||'');
-          const resolvedDecimals=Number(tx.decimals??tx.tokenDecimals??meta.decimals??meta.tokenDecimals??(nft&&nft.decimals));
-          tx.__resolvedDecimals=Number.isFinite(resolvedDecimals)&&resolvedDecimals>=0&&resolvedDecimals<=30?resolvedDecimals:8;
-          if(meta.kind==='nft'||tx.nftId!=null||tx.tokenId!=null||nft&&(!meta.symbol&&nft.image))tx.__assetKind='nft';
-          else if(meta.kind==='meme'||meta.symbol||meta.name)tx.__assetKind='token';
-        }catch(_){}
-      }
-      const isZeroAddress = v => /^0x0{40}$/i.test(String(v||'')) || /^fox0{20,}$/i.test(String(v||''));
-      const classifiedHistory = uniqueHistory.filter(tx=>{
-        const from=String(tx.from||tx.sender||tx.minter||tx.creator||'').toLowerCase();
-        const to=String(tx.to||tx.recipient||tx.owner||'').toLowerCase();
-        const isMint=!!tx.__mint || tx.type==='mint' || tx.event==='Mint' || tx.action==='mint' || isZeroAddress(from);
-        const incoming=to===mine && from!==mine;
-        const outgoing=from===mine && to!==mine;
-        tx.__historyKind=isMint?'mint':(incoming?'in':(outgoing?'out':''));
-        return !!tx.__historyKind;
-      });
-      // Keep each actual on-chain transaction. The hash-based deduplication above
-      // already merges local/indexer copies of the same transaction; never merge
-      // distinct transactions merely because their amounts differ by 10^8.
-      classifiedHistory.forEach(tx=>{ delete tx.__sourceRank; delete tx.__local; });
-      window.__foxTxItems = classifiedHistory;
-      const escHistory = v => String(v ?? '—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-      const validAssetLabel = v => { const x=String(v??'').trim(); return x && !/^meme_[a-z0-9_-]+$/i.test(x) && !/^0x[0-9a-f]{40}$/i.test(x) && !/^fox[a-z0-9]{20,}$/i.test(x) ? x : ''; };
-      const fmtTime = tx => {
-        let raw = tx.timestamp ?? tx.ts ?? tx.createdAt ?? tx.time ?? tx.date;
-        if (typeof raw === 'string' && !/^\d+(\.\d+)?$/.test(raw)) { const parsed=Date.parse(raw); raw=Number.isNaN(parsed)?null:parsed; }
-        let n=Number(raw); if(!Number.isFinite(n)||!n)return '—'; if(n<1e12)n*=1000;
-        return new Date(n).toLocaleString(currentLang==='en'?'en-US':'fa-IR');
-      };
-      const renderHistoryItem = (tx, i) => {
-        const from=String(tx.from||tx.sender||tx.minter||tx.creator||'').toLowerCase();
-        const to=String(tx.to||tx.recipient||tx.owner||'').toLowerCase();
-        const incoming=tx.__historyKind==='in';
-        const isMint=tx.__historyKind==='mint';
-        const direction=isMint?(currentLang==='en'?'Minted':'مینت‌شده'):(incoming?(currentLang==='en'?'Received':'دریافت'):(currentLang==='en'?'Sent':'ارسال'));
-        const hash=tx.hash||tx.txHash||tx.transactionHash||tx.blockHash||'—';
-        const isNative=tx.asset==='native'||tx.token==='FOX'||tx.symbol==='FOX'||tx.tokenSymbol==='FOX'||tx.assetType==='native'||tx.kind==='native'||tx.tokenName==='Fox'||tx.assetName==='Fox';
-        const isNft=tx.__assetKind==='nft'||tx.nftId!=null||tx.versionId!=null||tx.tokenId!=null||tx.type==='nft';
-        const matchedMeme=Object.values((view&&view.memes)||{}).find(m=>String(m.tokenId||m.contract||'')===String(tx.tokenId||tx.contractAddress||tx.contract||tx.token||'')); const matchedNft=(view&&view.nfts||[]).find(n=>String(n.nftId||n.tokenId||n.id||'')===String(tx.nftId||tx.tokenId||tx.id||'')); const assetName=[tx.__resolvedAssetName,tx.assetName,tx.tokenName,tx.nftName,tx.name,tx.collectionName,tx.collection,tx.coinName,matchedNft&&(matchedNft.name||matchedNft.collection),matchedMeme&&(matchedMeme.name||matchedMeme.symbol)].map(validAssetLabel).find(Boolean)||(isNative?'Fox (Foxchain)':(isNft?'NFT':(currentLang==='en'?'Foxchain Token':'توکن Foxchain')));
-        const amount=formatFoxchainHistoryAmount(tx,isNative,matchedMeme,isNft);
-        const logo=tx.__resolvedImage||tx.imageUrl||tx.image||tx.tokenImage||tx.logo||(matchedNft&&(matchedNft.imageUrl||matchedNft.image))||(matchedMeme&&matchedMeme.imageUrl)||(isNative?FOX_LOGO:'');
-        return `<div class="tx-item foxchain-history-item ${incoming?'incoming':'outgoing'}" role="button" tabindex="0" onclick="openFoxHistoryDetail(${i})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openFoxHistoryDetail(${i})}">
-          ${logo?`<img class="tx-image foxchain-history-logo" src="${escHistory(logo)}" alt="" onerror="this.style.visibility='hidden'"/>`:`<div class="tx-image foxchain-history-logo" aria-hidden="true" style="display:grid;place-items:center;background:var(--bg-item)">${isNft?'◇':'◈'}</div>`}
-          <div class="tx-info"><div class="tx-title">${escHistory(assetName)}</div>
-          <div class="fox-history-summary"><span>${escHistory(fmtTime(tx))} · ${direction}</span><b>${escHistory(amount)}</b></div>
-          <div class="fox-history-meta"><span>${currentLang==='en'?'Date':'زمان انجام'}</span><b>${escHistory(fmtTime(tx))}</b></div>
-          <div class="fox-history-meta"><span>${currentLang==='en'?'Transaction hash':'هش تراکنش'}</span><b class="fox-history-hash" dir="ltr">${escHistory(hash)}</b></div>
-          <div class="fox-history-meta"><span>${currentLang==='en'?'Amount':'مقدار'}</span><b dir="ltr">${escHistory(amount)}</b></div>
-          <div class="fox-history-meta"><span>${currentLang==='en'?'Status':'وضعیت'}</span><b class="${incoming?'fox-in':'fox-out'}">${direction}</b></div></div><span style="color:var(--text-muted);font-size:1.1rem">›</span></div>`;
-      };
-      const histHtml=classifiedHistory.length?`<div class="tx-list foxchain-history-list">${classifiedHistory.map(renderHistoryItem).join('')}</div>`:`<div class="empty-state">${currentLang==='en'?'No transactions for this wallet yet':'برای این والت هنوز تراکنشی ثبت نشده است'}</div>`;
-      txContainers.forEach(el=>{el.innerHTML=histHtml;});
-      window.__foxHistoryPinned=true;
-      window.openFoxHistoryDetail = function(index){
-        const tx=(window.__foxTxItems||[])[index]; if(!tx)return;
-        const from=String(tx.from||tx.sender||tx.minter||tx.creator||'').toLowerCase();
-        const to=String(tx.to||tx.recipient||tx.owner||'').toLowerCase();
-        const incoming=tx.__historyKind==='in'; const isMint=tx.__historyKind==='mint';
-        const esc=v=>String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-        const hash=tx.hash||tx.txHash||tx.transactionHash||tx.blockHash||'—';
-        const isNative=tx.asset==='native'||tx.token==='FOX'||tx.symbol==='FOX'||tx.tokenSymbol==='FOX'||tx.assetType==='native'||tx.kind==='native'||tx.tokenName==='Fox'||tx.assetName==='Fox';
-        const isNft=tx.__assetKind==='nft'||tx.nftId!=null||tx.versionId!=null||tx.tokenId!=null||tx.type==='nft';
-        const matchedMeme=Object.values((Foxchain.view&&Foxchain.view.memes)||{}).find(m=>String(m.tokenId||m.contract||'')===String(tx.tokenId||tx.contractAddress||tx.contract||tx.token||'')); const matchedNft=(Foxchain.view&&Foxchain.view.nfts||[]).find(n=>String(n.nftId||n.tokenId||n.id||'')===String(tx.nftId||tx.tokenId||tx.id||'')); const asset=[tx.__resolvedAssetName,tx.assetName,tx.tokenName,tx.nftName,tx.name,tx.collectionName,tx.collection,tx.coinName,matchedNft&&(matchedNft.name||matchedNft.collection),matchedMeme&&(matchedMeme.name||matchedMeme.symbol)].map(validAssetLabel).find(Boolean)||(isNative?'Fox (Foxchain)':(isNft?'NFT':(currentLang==='en'?'Foxchain Token':'توکن Foxchain')));
-        const amount=formatFoxchainHistoryAmount(tx,isNative,matchedMeme,isNft);
-        const raw=tx.timestamp??tx.ts??tx.createdAt??tx.time??tx.date;
-        let date=raw; if(typeof raw==='number'||/^\d+(\.\d+)?$/.test(String(raw??''))){let n=Number(raw);if(n<1e12)n*=1000;date=n?new Date(n).toLocaleString(currentLang==='en'?'en-US':'fa-IR'):'—';}
-        const body=document.getElementById('txDetailContent'),modal=document.getElementById('txDetailModal'); if(!body||!modal)return;
-        const detailImage=tx.__resolvedImage||tx.imageUrl||tx.image||tx.tokenImage||tx.logo||(matchedNft&&(matchedNft.imageUrl||matchedNft.image))||(matchedMeme&&matchedMeme.imageUrl)||(isNative?FOX_LOGO:'');
-        body.innerHTML=`<div style="display:flex;align-items:center;gap:12px;margin-bottom:16px"><img src="${esc(detailImage)}" onerror="this.style.display='none'" style="width:58px;height:58px;object-fit:cover;border-radius:16px;background:#111"><div class="detail-nft-name">${esc(asset)}</div></div><div class="detail-row"><span class="detail-label">${currentLang==='en'?'Date':'زمان انجام'}</span><span class="detail-value">${esc(date)}</span></div><div class="detail-row"><span class="detail-label">${currentLang==='en'?'Transaction hash':'هش تراکنش'}</span><span class="detail-value" dir="ltr" style="word-break:break-all">${esc(hash)}</span></div><div class="detail-row"><span class="detail-label">${currentLang==='en'?'Amount':'مقدار'}</span><span class="detail-value" dir="ltr">${esc(amount)}</span></div><div class="detail-row"><span class="detail-label">${currentLang==='en'?'Status':'وضعیت'}</span><span class="detail-value" style="color:${incoming?'var(--accent-success)':'var(--accent-primary)'}">${isMint?(currentLang==='en'?'Minted':'مینت‌شده'):(incoming?(currentLang==='en'?'Received':'دریافت'):(currentLang==='en'?'Sent':'ارسال'))}</span></div>${from?`<div class="detail-row"><span class="detail-label">${currentLang==='en'?'Sender':'فرستنده'}</span><span class="detail-value" dir="ltr" style="word-break:break-all">${esc(from)}</span></div>`:''}${to?`<div class="detail-row"><span class="detail-label">${currentLang==='en'?'Recipient':'گیرنده'}</span><span class="detail-value" dir="ltr" style="word-break:break-all">${esc(to)}</span></div>`:''}`;
-        modal.classList.remove('closed');
-      };
-      const mint = document.getElementById('foxMintPanel');
-      const auth = view.isOwner || (view.mintAuth && (view.mintAuth.meme || view.mintAuth.nft));
-      if(mint){
-        // پنل متنی اختیاری — لوگو هدر اصلی است
-        mint.classList.add('hidden');
-      }
-      document.querySelectorAll('.hero-action-btn.swap').forEach(btn=>{ btn.style.opacity='0.4'; btn.title=currentLang==='en'?'Swaps are not available on Foxchain':'سواپ روی Foxchain نیست'; });
-
-      if(typeof status==='function') status('🦊 Foxchain · '+addr.slice(0,14)+'…', 'success');
-    }catch(e){
-      if(typeof status==='function') status('Foxchain: '+e.message,'error');
-    }
-  };
-
-window.foxShowActionDialog = function(id, content){
-    let overlay=document.getElementById(id);
-    if(!overlay){overlay=document.createElement('div');overlay.id=id;overlay.className='fox-action-overlay';document.body.appendChild(overlay);}
-    overlay.innerHTML=`<div class="fox-action-dialog" role="dialog" aria-modal="true">${content}</div>`;
-    overlay.classList.add('show');
-    overlay.onclick=e=>{if(e.target===overlay)overlay.classList.remove('show');};
-    return overlay;
-  };
-  window.foxCloseActionDialog = function(id){const el=document.getElementById(id);if(el)el.classList.remove('show');};
-  window.openFoxMintHub = function(){
-    const html=`<div class="fox-action-head"><div class="fox-action-emblem">🦊</div><h2>مرکز ساخت دارایی</h2><p>دارایی جدید خود را روی شبکه Foxchain ایجاد یا یک قرارداد را به کیف پول اضافه کنید.</p></div>
-      <div class="fox-action-grid">
-        <button class="fox-action-choice" onclick="foxCloseActionDialog('foxMintHub');openFoxMintMemeModal()"><span class="choice-icon">🪙</span><span><b>ساخت میم‌کوین</b><small>تعریف نام، نماد، عرضه و تصویر اختصاصی</small></span></button>
-        <button class="fox-action-choice" onclick="foxCloseActionDialog('foxMintHub');openFoxMintNftModal()"><span class="choice-icon">🖼️</span><span><b>مینت NFT</b><small>ساخت NFT با نام، تصویر و کالکشن</small></span></button>
-        <button class="fox-action-choice" onclick="foxCloseActionDialog('foxMintHub');openFoxImportContract()"><span class="choice-icon">🔗</span><span><b>افزودن قرارداد</b><small>نمایش توکن یا NFT موجود در شبکه</small></span></button>
-      </div><div class="fox-action-actions"><button class="btn btn-outline btn-full" onclick="foxCloseActionDialog('foxMintHub')">بستن</button></div>`;
-    foxShowActionDialog('foxMintHub',html);
-  };
-  window.foxAskContractAddress = async function(){
-    return new Promise(resolve=>{
-      const html=`<div class="fox-action-head"><div class="fox-action-emblem">🔗</div><h2>افزودن قرارداد</h2><p>آدرس قرارداد توکن یا NFT در شبکه Foxchain را وارد کنید.</p></div>
-      <label class="mint-field"><span>آدرس قرارداد</span><input id="foxImportContractInput" dir="ltr" autocomplete="off" placeholder="Fox..."/></label>
-      <div class="fox-action-actions"><button class="btn btn-success" onclick="(function(){const v=document.getElementById('foxImportContractInput').value.trim();foxCloseActionDialog('foxImportContractDialog');window.__foxImportResolve(v);})()">بررسی قرارداد</button><button class="btn btn-outline" onclick="foxCloseActionDialog('foxImportContractDialog');window.__foxImportResolve('')">انصراف</button></div>`;
-      window.__foxImportResolve=resolve;foxShowActionDialog('foxImportContractDialog',html);
-    });
-  };
-  window.openFoxMintMemeModal = async function(){
-    if(!Foxchain.privateKey || !Foxchain.wallet) return showNotification('error','🔒',currentLang==='en'?'Unlock your Foxchain wallet first':'ابتدا والت Foxchain را باز کنید');
-    const html=`<div class="fox-action-head"><div class="fox-action-emblem">🪙</div><h2>ساخت میم‌کوین</h2><p>مشخصات دارایی جدید را وارد کنید. اطلاعات پیش از ارسال قابل بازبینی است.</p></div>
-      <label class="mint-field"><span>نام میم‌کوین</span><input id="foxMemeName" maxlength="64" placeholder="مثلاً Fox Community"/></label>
-      <label class="mint-field"><span>نماد توکن</span><input id="foxMemeSymbol" maxlength="12" dir="ltr" placeholder="FOX"/></label>
-      <label class="mint-field"><span>مقدار عرضه</span><input id="foxMemeSupply" type="number" min="1" step="1" value="1000000" dir="ltr"/></label>
-      <label class="mint-field"><span>لینک تصویر یا لوگو (اختیاری)</span><input id="foxMemeImage" type="url" dir="ltr" placeholder="https://..."/></label>
-      <label class="mint-field"><span>توضیحات (اختیاری)</span><textarea id="foxMemeDescription" rows="3" placeholder="درباره توکن بنویسید..."></textarea></label>
-      <div class="fox-action-note">کارمزد و سهم‌های شبکه مطابق قوانین فعلی Foxchain اعمال می‌شوند. قبل از تأیید، اطلاعات را بررسی کنید.</div>
-      <div class="fox-action-actions"><button id="foxMemeSubmit" class="btn btn-success" onclick="submitFoxMintMeme()">ساخت میم‌کوین</button><button class="btn btn-outline" onclick="foxCloseActionDialog('foxMemeDialog')">انصراف</button></div>`;
-    foxShowActionDialog('foxMemeDialog',html);
-  };
-  window.submitFoxMintMeme = async function(){
-    const name=(document.getElementById('foxMemeName')?.value||'').trim();
-    const symbol=(document.getElementById('foxMemeSymbol')?.value||'').trim().toUpperCase();
-    const supply=(document.getElementById('foxMemeSupply')?.value||'').trim();
-    const imageUrl=(document.getElementById('foxMemeImage')?.value||'').trim();
-    const description=(document.getElementById('foxMemeDescription')?.value||'').trim();
-    if(!name||!symbol||!supply||!Number.isFinite(Number(supply))||Number(supply)<=0)return showNotification('error','⚠️',currentLang==='en'?'Enter a valid name, symbol, and supply':'نام، نماد و عرضه معتبر را وارد کنید');
-    if(imageUrl&&!/^https?:\/\//i.test(imageUrl))return showNotification('error','⚠️',currentLang==='en'?'Image URL must start with http:// or https://':'لینک تصویر باید با https:// یا http:// شروع شود');
-    const btn=document.getElementById('foxMemeSubmit');if(btn){btn.disabled=true;btn.textContent='در حال آماده‌سازی...';}
-    let liquidityWallet;
-    try{const lw=await api('/api/liquidity-wallets');const list=lw.list||[];if(list.length){
-      const opts=list.map((a,i)=>`<option value="${String(a).replace(/&/g,'&amp;').replace(/"/g,'&quot;')}">${i+1} · ${String(a).slice(0,22)}…</option>`).join('');
-      const choose=`<div class="fox-action-head"><div class="fox-action-emblem">💧</div><h2>والت نقدینگی</h2><p>در صورت تمایل یکی از والت‌های تأییدشده را انتخاب کنید.</p></div><label class="mint-field"><span>والت مقصد</span><select id="foxLiquidityChoice"><option value="">بدون انتخاب</option>${opts}</select></label><div class="fox-action-actions"><button class="btn btn-success" onclick="window.__foxLiquidityResolve(document.getElementById('foxLiquidityChoice').value);foxCloseActionDialog('foxLiquidityDialog')">ادامه</button><button class="btn btn-outline" onclick="window.__foxLiquidityResolve('');foxCloseActionDialog('foxLiquidityDialog')">رد کردن</button></div>`;
-      liquidityWallet=await new Promise(resolve=>{window.__foxLiquidityResolve=resolve;foxShowActionDialog('foxLiquidityDialog',choose);});
-    }}catch(e){console.warn(e);}
-    try{
-      const body={creator:Foxchain.wallet.address,privateKey:Foxchain.privateKey,name,symbol,supply,description,imageUrl};if(liquidityWallet)body.liquidityWallet=liquidityWallet;
-      const j=await api('/api/meme/mint',body);const coin=j.coin||{};const ctr=coin.contract||j.contract||j.tokenId;
-      foxSaveMintHistory(Foxchain.wallet.address,{type:'mint',assetType:'token',name:coin.name||name,symbol:coin.symbol||symbol,imageUrl:coin.imageUrl||imageUrl,contract:ctr,amount:coin.supply||coin.totalSupply||j.supply||supply,decimals:Number(coin.decimals??j.decimals??8),hash:j.hash||j.txHash||j.transactionHash||coin.hash||'',description:coin.description||description,from:Foxchain.wallet.address});
-      foxCloseActionDialog('foxMemeDialog');showNotification('success','✅','میم‌کوین با موفقیت ساخته شد');
-      const result=`<div class="fox-action-head"><div class="fox-action-emblem">🎉</div><h2>ساخت با موفقیت انجام شد</h2><p>${name} روی Foxchain ایجاد شد.</p></div><div class="mint-field"><span>آدرس قرارداد</span><input readonly dir="ltr" value="${String(ctr||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;')}"/></div><div class="fox-action-actions"><button class="btn btn-success" onclick="foxCloseActionDialog('foxMintResult')">متوجه شدم</button></div>`;
-      foxShowActionDialog('foxMintResult',result);await refreshFoxchainUI();
-    }catch(e){if(btn){btn.disabled=false;btn.textContent='ساخت میم‌کوین';}showNotification('error','❌',e.message||'ساخت توکن ناموفق بود');}
-  };
-
-  window.openFoxMintNftModal = async function(){
-    if(!Foxchain.privateKey || !Foxchain.wallet) return showNotification('error','🔒',currentLang==='en'?'Unlock your Foxchain wallet first':'ابتدا والت Foxchain را باز کنید');
-    let overlay=document.getElementById('foxMintNftDialog');
-    if(!overlay){
-      overlay=document.createElement('div'); overlay.id='foxMintNftDialog';
-      overlay.className='fox-action-overlay';
-      overlay.innerHTML=`<div class="fox-action-dialog" role="dialog" aria-modal="true">
-        <div class="fox-action-head"><div class="fox-action-emblem">🖼️</div><h2>مینت NFT</h2><p>یک اثر دیجیتال جدید روی Foxchain بسازید.</p></div>
-        <label class="mint-field"><span>نام NFT</span><input id="foxMintNftName" maxlength="80" placeholder="مثلاً Fox Genesis"/></label>
-        <label class="mint-field"><span>آدرس تصویر (URL)</span><input id="foxMintNftImage" type="url" placeholder="https://..."/></label>
-        <label class="mint-field"><span>نام کالکشن</span><input id="foxMintNftCollection" maxlength="60" value="FoxNFT"/></label>
-        <label class="mint-field"><span>تعداد نسخه</span><input id="foxMintNftQuantity" type="number" min="1" max="50" value="1"/></label>
-        <div style="display:flex;gap:9px;margin-top:18px"><button class="btn btn-success" style="flex:1" onclick="submitFoxMintNft()">🪙 مینت NFT</button><button class="btn btn-outline" style="flex:1" onclick="document.getElementById('foxMintNftDialog').remove()">انصراف</button></div>
-      </div>`;
-      overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.remove();});
-      document.body.appendChild(overlay);
-    }
-    overlay.classList.add('show');
-  };
-  window.submitFoxMintNft = async function(){
-    const name=(document.getElementById('foxMintNftName')?.value||'').trim();
-    const imageUrl=(document.getElementById('foxMintNftImage')?.value||'').trim();
-    const collection=(document.getElementById('foxMintNftCollection')?.value||'FoxNFT').trim()||'FoxNFT';
-    const quantity=Math.max(1,Math.min(50,parseInt(document.getElementById('foxMintNftQuantity')?.value||'1',10)||1));
-    if(!name)return showNotification('error','⚠️',currentLang==='en'?'Enter an NFT name':'نام NFT را وارد کنید');
-    if(imageUrl && !/^https?:\/\//i.test(imageUrl))return showNotification('error','⚠️',currentLang==='en'?'Image URL must start with http:// or https://':'آدرس تصویر باید با http یا https شروع شود');
-    const btn=document.querySelector('#foxMintNftDialog button.btn-success'); if(btn){btn.disabled=true;btn.textContent='در حال مینت...';}
-    try{
-      const j=await api('/api/nft/mint',{minter:Foxchain.wallet.address,privateKey:Foxchain.privateKey,name,description:'',imageUrl,quantity,collection});
-      const minted=Array.isArray(j.nfts)?j.nfts:[];
-      const mintedHash=j.hash||j.txHash||j.transactionHash||'';
-      foxSaveMintHistory(Foxchain.wallet.address,{type:'mint',assetType:'nft',name:name,collection,imageUrl:minted[0]?.imageUrl||minted[0]?.image||imageUrl,amount:minted.length||quantity,quantity:minted.length||quantity,contract:minted[0]?.contract||minted[0]?.contractAddress||'',tokenId:minted.map(n=>n.tokenId||n.nftId||n.id).filter(Boolean).join(', '),hash:mintedHash,from:Foxchain.wallet.address,description:minted[0]?.description||''});
-      const key='foxchainNFTCache:'+String(Foxchain.wallet.address).toLowerCase();
-      let old=[];try{old=await nftImageDB.getItem(key)||[]}catch(_){}
-      const merged=[...minted,...old].filter((n,i,a)=>a.findIndex(x=>String(x.nftId||x.tokenId||x.id)===String(n.nftId||n.tokenId||n.id))===i);
-      try{await nftImageDB.setItem(key,merged);}catch(_){}
-      Foxchain._nftSyncedForAddress=String(Foxchain.wallet.address).toLowerCase();
-      if(Foxchain.view)Foxchain.view.nfts=merged;
-      document.getElementById('foxMintNftDialog')?.remove();
-      await refreshFoxchainUI();
-      showNotification('success','🎉','مینت NFT با موفقیت انجام شد · '+minted.length+' نسخه');
-    }catch(e){showNotification('error','❌',e.message||String(e));if(btn){btn.disabled=false;btn.textContent='🪙 مینت NFT';}}
-  };
-
-
-  window.foxAfterPasswordUnlock = async function(password){
-    await unlockFoxchainWithPassword(password);
-    if(Foxchain.mode==='foxchain') await refreshFoxchainUI();
-  };
-})();
-
-
 // AUTO-LOCK (قفل خودکار بعد از ۵ دقیقه بی‌کاری) ✅ اصلاح #10
 // ═══════════════════════════════════════════════════════════════
 let idleTimer = null;
@@ -7594,61 +6072,13 @@ function setupAutoLock() {
                 state.unlocked = false;
                 state.signer = null;
                 clearSensitiveState();
-                if (typeof lockFoxchainSession === 'function') lockFoxchainSession();
-                if (!state.wallets.length && Foxchain && Foxchain.wallet) showFoxchainOnlyUnlock();
-                else showUnlockModal();
+                showUnlockModal();
                 showNotification('info', '🔒', t('locked'));
             }, 5 * 60 * 1000);
         }
     };
     ['click', 'touchstart', 'keydown'].forEach(ev => document.addEventListener(ev, resetIdle, { passive: true }));
     resetIdle();
-}
-
-// Foxchain-only installation: show a password unlock screen instead of the
-// Avalanche recovery/import screen. The encrypted recovery stays in IndexedDB.
-function showFoxchainOnlyUnlock() {
-    const modal = document.getElementById('loginModal');
-    const options = document.getElementById('loginOptions');
-    if (!modal) return;
-    if (options) options.classList.add('hidden');
-    ['unlockSection','createSection','createVerifySection','createPasswordSection','importSection','createFoxSection','importFoxSection'].forEach(id=>document.getElementById(id)?.classList.add('hidden'));
-    let panel = document.getElementById('foxOnlyUnlockSection');
-    if (!panel) {
-      panel = document.createElement('div'); panel.id='foxOnlyUnlockSection'; panel.className='';
-      panel.innerHTML = `<div style="text-align:center;padding:10px 0 18px"><div style="font-size:42px">🦊</div><h2 id="foxOnlyUnlockTitle">Foxchain Wallet</h2><p id="foxOnlyUnlockDesc" style="color:var(--text-muted)">Enter your wallet password to unlock</p></div><div class="input-group"><input id="foxOnlyUnlockPassword" type="password" autocomplete="current-password" placeholder="Wallet password"></div><button class="btn btn-success btn-full" id="foxOnlyUnlockButton" type="button">🔓 Unlock Wallet</button><div id="foxOnlyUnlockError" role="alert" style="color:var(--accent-primary);margin-top:10px;text-align:center"></div>`;
-      (document.querySelector('#loginModal .modal') || modal).appendChild(panel);
-      panel.querySelector('#foxOnlyUnlockButton').addEventListener('click', unlockFoxchainOnly);
-      panel.querySelector('#foxOnlyUnlockPassword').addEventListener('keydown',e=>{if(e.key==='Enter')unlockFoxchainOnly();});
-    }
-    panel.classList.remove('hidden');
-    const en=currentLang==='en';
-    panel.querySelector('#foxOnlyUnlockTitle').textContent=en?'Foxchain Wallet':'کیف پول Foxchain';
-    panel.querySelector('#foxOnlyUnlockDesc').textContent=en?'Enter your wallet password to unlock':'برای باز کردن کیف پول، رمز عبور را وارد کنید';
-    panel.querySelector('#foxOnlyUnlockPassword').placeholder=en?'Wallet password':'رمز عبور کیف پول';
-    panel.querySelector('#foxOnlyUnlockButton').textContent=en?'🔓 Unlock Wallet':'🔓 باز کردن کیف پول';
-    modal.classList.remove('closed');
-    setTimeout(()=>panel.querySelector('#foxOnlyUnlockPassword')?.focus(),100);
-}
-async function unlockFoxchainOnly(){
-    const input=document.getElementById('foxOnlyUnlockPassword');
-    const error=document.getElementById('foxOnlyUnlockError');
-    const button=document.getElementById('foxOnlyUnlockButton');
-    const pass=input?.value||'';
-    if(!pass){if(error)error.textContent=currentLang==='en'?'Enter your password':'رمز عبور را وارد کنید';return;}
-    if(button)button.disabled=true;
-    try{
-      const ok=await unlockFoxchainWithPassword(pass);
-      if(!ok)throw new Error(currentLang==='en'?'Incorrect password or wallet data':'رمز عبور یا اطلاعات کیف پول نادرست است');
-      state.currentPassword=pass; state.unlocked=true;
-      Foxchain.mode='foxchain'; localStorage.setItem('foxchainMode','foxchain');
-      document.getElementById('foxOnlyUnlockSection')?.classList.add('hidden');
-      document.getElementById('loginModal')?.classList.add('closed');
-      applyChainModeUI();
-      await refreshFoxchainUI();
-      setupAutoLock();
-    }catch(e){if(error)error.textContent=e.message||String(e);}
-    finally{if(button)button.disabled=false;}
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -7666,7 +6096,6 @@ async function init() {
 
         await checkBiometricSupport();
         await loadWallets();
-        const savedFoxWallet = (typeof loadFoxWalletRecord === 'function') ? await loadFoxWalletRecord() : null;
         applyBalanceVisibility();
         updateUI();
 
@@ -7698,13 +6127,6 @@ async function init() {
                 document.getElementById('loginModal').classList.add('closed');
                 setTimeout(async () => { const success = await tryBiometricUnlock(); if (!success) showUnlockModal(); }, 500);
             } else { showUnlockModal(); }
-        } else if (savedFoxWallet && savedFoxWallet.encryptedRecovery) {
-            Foxchain.mode = 'foxchain';
-            localStorage.setItem('foxchainMode','foxchain');
-            Foxchain.wallet = savedFoxWallet;
-            applyChainModeUI();
-            showFoxchainOnlyUnlock();
-            return;
         } else {
             document.getElementById('loginModal').classList.remove('closed');
             document.getElementById('loginOptions').classList.remove('hidden');
